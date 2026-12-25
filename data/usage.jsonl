@@ -3446,3 +3446,14 @@
 {"ts": "2026-12-24T23:12:08.906755+00:00", "stage": "brief", "model": "claude-haiku-5-5", "input": 5771, "output": 3004, "cache_read": 0, "usd": 0.002079, "measured": true, "prices_checked": "2026-11-10"}
 {"ts": "2026-12-24T23:12:21.725104+00:00", "stage": "brief", "model": "claude-haiku-5-5", "input": 5126, "output": 2682, "cache_read": 0, "usd": 0.001854, "measured": true, "prices_checked": "2026-11-10"}
 {"ts": "2026-12-24T23:12:39.766642+00:00", "stage": "overview", "model": "claude-sonnet-5-5", "input": 18542, "output": 2432, "cache_read": 0, "usd": 0.061404, "measured": true, "prices_checked": "2026-11-10"}
+{"ts": "2026-12-25T23:08:38.774291+00:00", "stage": "triage", "model": "claude-haiku-5-5", "input": 4899, "output": 2896, "cache_read": 0, "usd": 0.001938, "measured": true, "prices_checked": "2026-11-10"}
+{"ts": "2026-12-25T23:08:53.744811+00:00", "stage": "triage", "model": "claude-haiku-5-5", "input": 4982, "output": 4278, "cache_read": 0, "usd": 0.002637, "measured": true, "prices_checked": "2026-11-10"}
+{"ts": "2026-12-25T23:08:58.732117+00:00", "stage": "triage", "model": "claude-haiku-5-5", "input": 3408, "output": 1303, "cache_read": 0, "usd": 0.000992, "measured": true, "prices_checked": "2026-11-10"}
+{"ts": "2026-12-25T23:09:11.959200+00:00", "stage": "brief", "model": "claude-haiku-5-5", "input": 5645, "output": 2642, "cache_read": 0, "usd": 0.001886, "measured": true, "prices_checked": "2026-11-10"}
+{"ts": "2026-12-25T23:09:24.160444+00:00", "stage": "brief", "model": "claude-haiku-5-5", "input": 5210, "output": 2598, "cache_read": 0, "usd": 0.00182, "measured": true, "prices_checked": "2026-11-10"}
+{"ts": "2026-12-25T23:09:36.034279+00:00", "stage": "brief", "model": "claude-haiku-5-5", "input": 4908, "output": 2699, "cache_read": 0, "usd": 0.00184, "measured": true, "prices_checked": "2026-11-10"}
+{"ts": "2026-12-25T23:09:47.088990+00:00", "stage": "brief", "model": "claude-haiku-5-5", "input": 3835, "output": 2435, "cache_read": 0, "usd": 0.001601, "measured": true, "prices_checked": "2026-11-10"}
+{"ts": "2026-12-25T23:09:58.542505+00:00", "stage": "brief", "model": "claude-haiku-5-5", "input": 4332, "output": 2479, "cache_read": 0, "usd": 0.001673, "measured": true, "prices_checked": "2026-11-10"}
+{"ts": "2026-12-25T23:10:11.912809+00:00", "stage": "brief", "model": "claude-haiku-5-5", "input": 4295, "output": 2848, "cache_read": 0, "usd": 0.001853, "measured": true, "prices_checked": "2026-11-10"}
+{"ts": "2026-12-25T23:10:20.990700+00:00", "stage": "brief", "model": "claude-haiku-5-5", "input": 4054, "output": 1936, "cache_read": 0, "usd": 0.001373, "measured": true, "prices_checked": "2026-11-10"}
+{"ts": "2026-12-25T23:10:39.325442+00:00", "stage": "overview", "model": "claude-sonnet-5-5", "input": 12250, "output": 2461, "cache_read": 0, "usd": 0.04911, "measured": true, "prices_checked": "2026-11-10"}

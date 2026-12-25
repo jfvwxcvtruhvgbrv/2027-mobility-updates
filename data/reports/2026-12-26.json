@@ -1,0 +1,2360 @@
+{
+ "date": "2026-12-26",
+ "generated_kst": "08:05",
+ "stats": {
+  "candidates": 74,
+  "relevant": 54,
+  "events": 53
+ },
+ "overview": {
+  "top3": [
+   "동적 가우시안 스플래팅 기반 주행 장면 재구성은 보류 프레임 화질이 최대 29.9dB PSNR에 달해도 움직이는 차량 속도는 실제의 1~17%에 그쳐, 화질 지표만으로는 주행 장면의 동역학 재현을 보증하지 못함을 보여줬다.",
+   "SAIC 폭스바겐이 중국에서 개발·생산한 ID. ERA 9X를 베트남에 출시해, 중국산 신에너지차 첫 수출이자 베트남 최초의 외국계 브랜드 EREV가 됐다.",
+   "Solaris가 그디니아 교통회사 GKM의 전기버스 20대 주문을 받았지만 자금 조달 확정이 조건이어서, 도시 전기버스 도입이 재원 결정에 달려 있음을 보여준다."
+  ],
+  "flows": [
+   {
+    "title": "설계·배터리·충전까지, 환경성 평가가 사용 이후 단계로 넓어진다",
+    "text": "트럭 후미등의 분해 설계 평가, 튀르키예 전기차와 휘발유차의 생애주기 탄소 비교, 폐배터리 재활용 공정과 재사용 검토가 모두 생산·주행 이후의 폐기·회수 단계를 본다. 브라질의 배터리 단위 인수 원장 제안은 총중량만 적는 현행 기록을 Li·Ni·Co·Mn 회수 질량으로 바꾸려는 시도다. 각 연구가 다루는 대상은 다르지만, 구조 설계나 기록 방식 같은 초기 선택이 회수·환경 결과를 좌우한다는 점이 공통된다.",
+    "ids": [
+     "58ec6b003205",
+     "b50cd27ec025",
+     "323b5f71b5a2",
+     "ef9c0996a2c4",
+     "d16315c3fba6"
+    ]
+   },
+   {
+    "title": "킥보드·자전거 안전을 노면 진동과 음주로 정량화",
+    "text": "전동 킥보드 두 종의 아스팔트·포장석 진동 실험과 자전거 시트포스트·핸들바의 노면 4종·속도 4단계 진동 전달률 측정은 노면과 속도에 따른 탑승자 부담을 가속도계로 수치화한다. 음주 상태의 킥보드 주행 실험은 모션캡처, 시선추적, IMU로 운전자 행동 변화를 측정해 같은 안전 문제를 사람 요인 쪽에서 다룬다.",
+    "ids": [
+     "23185eb707ca",
+     "6a140c3eef54",
+     "818857413e41"
+    ]
+   },
+   {
+    "title": "중국에서 개발·생산한 기술이 해외와 신사업으로 뻗는다",
+    "text": "ID. ERA 9X는 중국에서 개발·생산해 베트남에 수출한 폭스바겐의 첫 중국산 NEV 사례다. 한편 BYD는 12월 27일 지능화 행사를 예고했고 방청은 누적 70만 대를 넘겼으며, 샤오펑은 2027년 로봇 R&D 인력을 1,000명 이상으로 늘려 휴머노이드 하드웨어 양산을 노린다. 중국 업체의 차량·지능화·로봇 투자가 함께 진행 중이다.",
+    "ids": [
+     "4621bc048a50",
+     "196c52ec903f",
+     "69aa6f13fd8b",
+     "f0f0e436cd2a"
+    ]
+   },
+   {
+    "title": "전기 상용차 확산은 재원과 충전 설비 배치에 좌우된다",
+    "text": "Solaris의 그디니아 전기버스 추가 주문은 자금 조달 확정에 연동돼 있다. 바이에른–오스트리아 회랑을 다룬 연구는 전기 대형트럭을 위해 플러그인 충전, 배터리 교환, 전기도로시스템을 함께 놓고 운송사 비용과 대기 행렬, 운전시간 규제를 반영한다. 두 사례 모두 상용 전기차 도입이 차량 구매만이 아니라 돈과 충전 인프라 설계에 달려 있음을 보여준다.",
+    "ids": [
+     "5510ffd7dc29",
+     "cbafdddf29b5"
+    ]
+   }
+  ]
+ },
+ "items": [
+  {
+   "id": "52d9e3854fac",
+   "url": "https://arxiv.org/abs/2612.40339v1",
+   "title": "Motion from Doppler: Evaluating and Correcting Vehicle Motion in Dynamic Gaussian Splatting of Driving Scenes",
+   "snippet": "Dynamic Gaussian splatting reconstructs driving scenes that re-render convincingly, yet the reconstructed vehicles do not necessarily move correctly. On OmniHD-Scenes, three recent self-supervised methods achieve up to 29.9 dB PSNR on held-out frames while moving vehicles at only 1-17% of the ground-truth speed. The error remains hidden because a monocular camera can barely observe motion along its line of sight and held-out frames lie between training frames, which bound the position error. We evaluate motion causally: a reconstruction built from 3 s of history must extrapolate the next 1.9 s, so velocity errors become position errors that images cannot hide. This exposes a second problem: even for rigid vehicle instances started from a LiDAR-track velocity, photometric training makes this velocity unreliable at the last training frame. Automotive radar measures the missing line-of-sigh",
+   "publisher": "arXiv",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-24T05:22:03+00:00",
+   "kind": "paper",
+   "authors": "Jianyu Wang, Junchen Liu, Yinhe Li, Xuyuan Lin, Zeyu Li, Mingxuan Song",
+   "area": "research",
+   "tags": [
+    "자율주행",
+    "IT·SW·AI"
+   ],
+   "new_topic": null,
+   "entities": [
+    "Dynamic Gaussian Splatting"
+   ],
+   "event": "doppler-vehicle-motion-gaussian-splatting",
+   "score": 4,
+   "ko": "도플러로부터 모션 추정: 주행 장면 동적 가우시안 스플래팅에서 차량 움직임 평가 및 보정",
+   "story_country": "글로벌",
+   "story_region": "글로벌",
+   "novel_entities": [
+    "Dynamic Gaussian Splatting"
+   ],
+   "novel": true,
+   "rank": 5.5,
+   "also": [],
+   "countries": [
+    "글로벌"
+   ],
+   "basis": "abstract",
+   "title_ko": "동적 가우시안 스플래팅 주행 장면 재구성, 차량 움직임은 실제 속도의 1~17% 수준",
+   "brief": "연구진은 OmniHD-Scenes 데이터셋에서 최근 자기지도 학습 방법 3종을 평가했다고 arXiv에 발표했다. 세 방법은 보류 프레임에서 최대 29.9dB PSNR을 기록했지만, 움직이는 차량 속도는 실제 정답 속도의 1~17%에 머물렀다. 연구진은 과거 3초로 재구성해 다음 1.9초를 외삽하는 인과적 평가를 도입해, 속도 오차가 위치 오차로 드러나도록 했다.",
+   "why": "영상 품질 지표만으로는 차량 운동 오류가 드러나지 않으므로, 시뮬레이션용 장면 재구성의 검증 기준에 위치·속도 지표를 포함할 필요가 있음을 시사한다."
+  },
+  {
+   "id": "58ec6b003205",
+   "url": "https://doi.org/10.1177/0734242x261514204",
+   "title": "Design for disassembly in automotive lighting systems: Lessons from truck taillight manufacturing",
+   "snippet": "The increase in the production and consumption of electrical and electronic equipment worldwide intensifies the generation of waste, whose management is complex and conditioning materials circularity. To avoid disposal and to extend product lifespans, repair, refurbishment and reuse are crucial strategies, promoted by using Design for Disassembly (DfD), aiming at the sustainable end-of-life (EoL) management of these products. This article studies the environmental performance of two automotive lighting designs through a case-study analysis grounded in DfD principles and life cycle assessment (LCA). The study compares two real-world taillight designs, one modular and one non-modular, produced by the same manufacturer, evaluating how structural design choices influence EoL outcomes and overall environmental impact. LCA impact categories were assessed in four EoL scenarios, from the extract",
+   "publisher": "Waste Management & Research The Journal for a Sustainable Circular Economy",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-24",
+   "kind": "paper",
+   "authors": "Cátia Machado, Samuel Batista, Ana Paula Gomes, Pedro Fonseca",
+   "area": "research",
+   "tags": [
+    "지속가능성",
+    "제조·3D프린팅",
+    "패키징"
+   ],
+   "new_topic": null,
+   "entities": [
+    "truck taillight"
+   ],
+   "event": "automotive-lighting-design-for-disassembly",
+   "score": 4,
+   "ko": "자동차 조명 시스템의 분해 설계: 트럭 테일라이트 제조에서 얻은 교훈",
+   "story_country": "글로벌",
+   "story_region": "글로벌",
+   "novel_entities": [
+    "truck taillight"
+   ],
+   "novel": true,
+   "rank": 5.5,
+   "also": [],
+   "countries": [
+    "글로벌"
+   ],
+   "basis": "abstract",
+   "title_ko": "트럭 후미등 사례로 본 자동차 조명의 분해 설계와 환경성 평가",
+   "brief": "포르투갈 연구진(Machado 외)은 같은 제조사가 생산한 모듈형과 비모듈형 두 종류의 트럭 후미등을 비교한 사례 연구를 Waste Management & Research에 발표했다. 연구는 분해 설계(DfD) 원칙과 전과정평가(LCA)를 적용해 구조 설계 선택이 폐기 단계 결과와 환경 영향에 어떤 차이를 만드는지 네 가지 폐기 시나리오로 평가했다.",
+   "why": "모듈형 구조와 체결 방식이 수리·재활용 결과를 바꾼다는 점에서, 램프 하우징의 분리 구조와 조립 방식 결정이 환경 성능과 직결됨을 보여준다."
+  },
+  {
+   "id": "23185eb707ca",
+   "url": "https://doi.org/10.3390/app0004783410",
+   "title": "Experimental Investigation of Road-Induced Vibrations in Electric Kick Scooters Under Different Speed and Road Surface Conditions",
+   "snippet": "Road-induced vibrations in electric micromobility vehicles are commonly investigated from a ride comfort perspective, while their amplitude, directional, and spectral characteristics remain less extensively explored. This study presents an experimental investigation of the structural vibration response of two commercial electric kick scooters with different mechanical layouts. A dedicated measurement setup and a repeatable on-road testing protocol enable the acquisition of triaxial accelerations at the deck and steering under representative operating conditions. The experimental campaign considers two urban road surfaces, asphalt and pavé, at quasi-constant speeds covering the investigated operating ranges. Acceleration signals are analyzed using complementary time- and frequency-domain descriptors, allowing for comparisons across vehicles, surfaces, and operating conditions in terms of ",
+   "publisher": "Applied Sciences",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-23",
+   "kind": "paper",
+   "authors": "Angelo Domenico Vella, Alessandro Vigliani",
+   "area": "research",
+   "tags": [
+    "마이크로모빌리티",
+    "CMF·소재",
+    "인간공학"
+   ],
+   "new_topic": null,
+   "entities": [
+    "electric kick scooter"
+   ],
+   "event": "e-kick-scooter-road-vibration",
+   "score": 4,
+   "ko": "속도와 노면 조건에 따른 전동 킥보드의 도로 유발 진동 실험 연구",
+   "story_country": "글로벌",
+   "story_region": "글로벌",
+   "novel_entities": [
+    "electric kick scooter"
+   ],
+   "novel": true,
+   "rank": 5.5,
+   "also": [],
+   "countries": [
+    "글로벌"
+   ],
+   "basis": "abstract",
+   "title_ko": "전동 킥보드의 노면 진동, 속도와 노면 조건별 실험 결과",
+   "brief": "이탈리아 연구진(Vella, Vigliani)은 Applied Sciences에 발표한 실험에서 기계 구조가 다른 상용 전동 킥보드 두 종의 진동 반응을 측정했다. 연구진은 데크와 조향부에 3축 가속도계를 달고 아스팔트와 포장석(파베) 두 도로에서 거의 일정한 속도로 주행해 시간·주파수 영역 지표로 비교했다.",
+   "why": "데크와 조향부에 전달되는 진동 특성이 노면과 속도에 따라 달라지므로, 부품 내구성과 손잡이·데크 진동 저감 설계 기준을 정할 때 참고할 수 있다."
+  },
+  {
+   "id": "8db867dfcea0",
+   "url": "https://www.caranddriver.com/news/a74765773/first-generation-porsche-cayenne-ls-v8-swap/",
+   "title": "This Kit Lets You Swap an LS V-8 into a First-Gen Porsche Cayenne",
+   "snippet": "Chevy’s small-block V-8 is pretty much the most popular engine swap out there, and it’s coming to the Cayenne.",
+   "publisher": "Car and Driver",
+   "region": "북미",
+   "country": "미국",
+   "published": "2026-12-25T16:00:00+00:00",
+   "kind": "rss",
+   "area": "car",
+   "tags": [
+    "레트로·클래식",
+    "제조·3D프린팅"
+   ],
+   "new_topic": null,
+   "entities": [
+    "Porsche Cayenne",
+    "Chevy LS V-8"
+   ],
+   "event": "ls-v8-swap-kit-porsche-cayenne",
+   "score": 3,
+   "ko": "1세대 포르쉐 카이엔에 LS V8 엔진을 swap할 수 있는 키트",
+   "story_country": "미국",
+   "story_region": "북미",
+   "novel_entities": [
+    "Chevy LS V-8"
+   ],
+   "novel": true,
+   "rank": 4.5,
+   "also": [],
+   "countries": [
+    "미국"
+   ],
+   "resolved_url": "https://www.caranddriver.com/news/a74765773/first-generation-porsche-cayenne-ls-v8-swap/",
+   "basis": "body",
+   "title_ko": "Chavis Performance and Engineering, 초대형 포르쉐 카이엔 1세대용 LS V8 스와프 키트 출시",
+   "brief": "미국 Car and Driver는 메릴랜드 소재 Chavis Performance and Engineering(CPE)이 1세대 포르쉐 카이엔에 쉐보레 LS V-8을 이식하는 키트를 내놓았다고 보도했다. 회사는 911과 박스터 등 포르쉐 차량에 LS 스와프를 해온 경험을 바탕으로 다른 정비소가 카이엔 작업을 할 수 있도록 이 키트를 마련했다고 밝혔다. 매체는 터보 모델의 트윈터보 V-8을 교체하기보다 V-6 모델에 적용하는 것이 의미가 있을 것이라고 평가했다.",
+   "why": "엔진 스와프는 엔진룸 공간과 냉각 계통, 변속기 연결 조건에 따라 가능 여부가 갈리므로 개조 설계 시 차종별 장착 제약을 먼저 확인해야 한다."
+  },
+  {
+   "id": "e0b27a37671c",
+   "url": "https://www.caranddriver.com/news/a74786927/car-and-drivers-best-images-2026/",
+   "title": "Car and Driver's Best Images of 2026",
+   "snippet": "Our photographers snapped incredible shots of everything from the Mustang Dark Horse SC getting sideways to the Zoox pod that portends an autonomous future.",
+   "publisher": "Car and Driver",
+   "region": "북미",
+   "country": "미국",
+   "published": "2026-12-25T19:00:00+00:00",
+   "kind": "rss",
+   "area": "car",
+   "tags": [
+    "모터쇼·전시"
+   ],
+   "new_topic": null,
+   "entities": [
+    "Car and Driver",
+    "Mustang Dark Horse SC",
+    "Zoox"
+   ],
+   "event": "car-and-driver-best-images-2026",
+   "score": 2,
+   "ko": "Car and Driver가 뽑은 2026년 최고의 이미지",
+   "story_country": "미국",
+   "story_region": "북미",
+   "novel_entities": [
+    "Mustang Dark Horse SC"
+   ],
+   "novel": true,
+   "rank": 3.5,
+   "also": [],
+   "countries": [
+    "미국"
+   ],
+   "resolved_url": "https://www.caranddriver.com/news/a74786927/car-and-drivers-best-images-2026/",
+   "basis": "body",
+   "title_ko": "Car and Driver, 2026년 베스트 사진 모음 공개",
+   "brief": "미국 Car and Driver는 2026년 한 해 동안 촬영된 베스트 사진을 모아 소개했다. 매체는 차량 성능 측정 장면과 머스탱·차저 비교 촬영, 아큐라와 그 전신 차량의 대면 장면 등을 주요 사진으로 꼽았다. 성능 테스트 장면에서는 포르쉐 카이엔 터보 일렉트릭이 150mph까지 가속 후 정지하는 데 16.4초가 걸렸다고 전했다.",
+   "why": ""
+  },
+  {
+   "id": "deab0f0dc192",
+   "url": "https://www.caranddriver.com/news/a74656221/cars-we-cant-wait-to-drive-2027/",
+   "title": "These Are the New Cars We’re Most Excited to Drive in 2027",
+   "snippet": "Our editors detail which new or heavily refreshed cars they’re itching to get behind the wheel of next year.",
+   "publisher": "Car and Driver",
+   "region": "북미",
+   "country": "미국",
+   "published": "2026-12-25T16:00:00+00:00",
+   "kind": "rss",
+   "area": "car",
+   "tags": [
+    "신차·현지출시"
+   ],
+   "new_topic": null,
+   "entities": [
+    "Car and Driver"
+   ],
+   "event": "car-and-driver-most-anticipated-2027",
+   "score": 3,
+   "ko": "2027년에 가장 타보고 싶은 신차들",
+   "story_country": "미국",
+   "story_region": "북미",
+   "novel_entities": [],
+   "novel": false,
+   "rank": 3.0,
+   "also": [],
+   "countries": [
+    "미국"
+   ],
+   "resolved_url": "https://www.caranddriver.com/news/a74656221/cars-we-cant-wait-to-drive-2027/",
+   "basis": "body",
+   "title_ko": "Car and Driver 편집진이 꼽은 2027년 출시 기대 신차",
+   "brief": "미국 Car and Driver 편집진은 2027년에 직접 운전해보고 싶은 신차 목록을 발표했다. 편집자 한 명은 2028년형 인피니티 Q50S를 꼽으며, 수동변속기와 트윈터보 V-6 조합이 기대를 모은다고 밝혔다. 같은 매체는 2027년형 로그 하이브리드를 주류 차량으로 평가하면서도 준중형 SUV보다 스포츠 세단에 더 끌린다는 입장을 전했다.",
+   "why": "수동변속기와 트윈터보 V-6 같은 조작계 구성이 스포츠 세단의 주행 재미를 좌우한다는 점에서, 플랫폼과 파워트레인 선택이 상품성 인식에 영향을 준다는 신호로 볼 수 있다."
+  },
+  {
+   "id": "5510ffd7dc29",
+   "url": "https://www.electrive.com/2026/12/25/solaris-wins-contract-for-20-electric-buses-for-gdynia/",
+   "title": "Solaris wins contract for 20 electric buses for Gdynia",
+   "snippet": "In Poland, Gdynia Municipal Transport (GKM), the municipal transport company from Gdynia, has selected Solaris as the supplier for 20 electric buses through a tender. Delivery is to be completed within one year of contract signing and is scheduled for the end of 2027.",
+   "publisher": "electrive",
+   "region": "유럽",
+   "country": "독일",
+   "published": "2026-12-25T09:00:00+00:00",
+   "kind": "rss",
+   "area": "mobility",
+   "tags": [
+    "상용차",
+    "대중교통"
+   ],
+   "new_topic": null,
+   "entities": [
+    "Solaris",
+    "Gdynia Municipal Transport (GKM)"
+   ],
+   "event": "solaris-gdynia-20-electric-buses",
+   "score": 3,
+   "ko": "Solaris, 그디니아 시에 전기버스 20대 공급 계약 획득",
+   "story_country": "폴란드",
+   "story_region": "유럽",
+   "novel_entities": [
+    "Gdynia Municipal Transport (GKM)"
+   ],
+   "novel": true,
+   "rank": 4.5,
+   "also": [],
+   "countries": [
+    "폴란드"
+   ],
+   "resolved_url": "https://www.electrive.com/2026/12/25/solaris-wins-contract-for-20-electric-buses-for-gdynia/",
+   "basis": "body",
+   "title_ko": "Solaris, 그디니아 전기버스 20대 계약 수주",
+   "brief": "폴란드 electrive는 Solaris가 그디니아 교통회사 GKM으로부터 전기버스 20대를 수주했다고 보도했다. 주문은 10.5m급 4대, Urbino 12 electric 9대, 굴절버스 Urbino 18 electric 7대로 구성된다. GKM은 이번 추가 구매를 자금 조달 확정에 연동시켰으며, 자금 결정은 향후 몇 주 안에 나올 예정이라고 전했다.",
+   "why": "Urbino 12는 최대 100명, Urbino 18은 최대 145명을 수용하는 등 차종별 정원과 배터리 용량(600kWh, 800kWh)이 달라 노선과 충전 조건에 맞춘 차종 구성이 필요하다."
+  },
+  {
+   "id": "f0f0e436cd2a",
+   "url": "https://cnevpost.com/2026/12/25/xpeng-accelerates-robotics-talent-buildup-rd-team-1000-2027/?ref=rss",
+   "title": "Xpeng accelerates robotics talent buildup, expects R&D team to exceed 1,000 in 2027, report says",
+   "snippet": "Xpeng vice president Jacky Gu has stepped down as head of the powertrain center to focus full-time on robotics hardware architecture and mass production. Read the full article on CnEVPost .",
+   "publisher": "CnEVPost",
+   "region": "동아시아",
+   "country": "중국",
+   "published": "2026-12-25T10:39:32+00:00",
+   "kind": "rss",
+   "area": "research",
+   "tags": [
+    "로보틱스",
+    "자율주행"
+   ],
+   "new_topic": null,
+   "entities": [
+    "Xpeng",
+    "Jacky Gu"
+   ],
+   "event": "xpeng-robotics-talent-2027",
+   "score": 3,
+   "ko": "샤오펑, 로보틱스 인재 확보 가속… 2027년 R&D 팀 1,000명 넘을 전망",
+   "story_country": "중국",
+   "story_region": "동아시아",
+   "novel_entities": [
+    "Jacky Gu"
+   ],
+   "novel": true,
+   "rank": 4.5,
+   "also": [],
+   "countries": [
+    "중국"
+   ],
+   "resolved_url": "https://cnevpost.com/2026/12/25/xpeng-accelerates-robotics-talent-buildup-rd-team-1000-2027/?ref=rss",
+   "basis": "body",
+   "title_ko": "샤오펑, 2027년 로봇 R&D 인력 1,000명 이상으로 확대 계획",
+   "brief": "중국 CnEVPost는 21jingji 보도를 인용해 샤오펑(Xpeng)이 2027년 로봇 연구개발 인력을 1,000명 이상으로 늘릴 계획이라고 전했다. 보도에 따르면 회사는 2027년 1월 아이언(Iron) 휴머노이드 로봇의 하드웨어 양산을 목표로 하고 있다. 부사장 Jacky Gu는 파워트레인 센터장직에서 물러나 로봇 하드웨어 아키텍처와 양산에 전념하게 됐다.",
+   "why": ""
+  },
+  {
+   "id": "196c52ec903f",
+   "url": "https://cnevpost.com/2026/12/25/byd-vehicle-intelligence-event-dec-27-2026/?ref=rss",
+   "title": "BYD to hold vehicle intelligence event on December 27, teasing city-driving upgrade",
+   "snippet": "BYD's official teaser poster hints that its entry-level God's Eye C driver assistance system could gain city navigation capabilities. Read the full article on CnEVPost .",
+   "publisher": "CnEVPost",
+   "region": "동아시아",
+   "country": "중국",
+   "published": "2026-12-25T02:39:47+00:00",
+   "kind": "rss",
+   "area": "car",
+   "tags": [
+    "자율주행",
+    "IT·SW·AI"
+   ],
+   "new_topic": null,
+   "entities": [
+    "BYD",
+    "God's Eye C"
+   ],
+   "event": "byd-vehicle-intelligence-event-dec27",
+   "score": 3,
+   "ko": "BYD, 12월 27일 차량 지능화 행사 개최 예고… 도심 주행 업그레이드 암시",
+   "story_country": "중국",
+   "story_region": "동아시아",
+   "novel_entities": [
+    "God's Eye C"
+   ],
+   "novel": true,
+   "rank": 4.5,
+   "also": [],
+   "countries": [
+    "중국"
+   ],
+   "resolved_url": "https://cnevpost.com/2026/12/25/byd-vehicle-intelligence-event-dec-27-2026/?ref=rss",
+   "basis": "body",
+   "title_ko": "BYD, 12월 27일 차량 지능화 행사 예고…도심 주행 기능 업그레이드 암시",
+   "brief": "BYD는 12월 27일 오후 7시(베이징 시간) 차량 지능화 행사를 연다고 웨이보를 통해 밝혔다. 회사는 구체적인 기술 내용은 공개하지 않았지만, 공개된 티저 포스터는 엔트리급 God's Eye C 운전보조 시스템에 도심 내비게이션 기능이 추가될 수 있음을 시사했다. 앞서 5월 28일 행사에서 BYD는 God's Eye C를 맵리스 엔드투엔드 아키텍처 기반 4.0 버전으로 올리고 '준(準)도심 내비게이션' 기능을 구현하겠다고 밝힌 바 있다. 이 기능은 9월 선행 체험 출시를 거쳐 12월 전면 확대될 예정이었다고 CnEVPost가 보도했다.",
+   "why": "운전보조 기능이 맵리스 방식으로 도심 주행을 지원하면 엔트리 트림 기준 센서·연산 사양과 HMI 내비게이션 화면 구성을 함께 검토해야 한다."
+  },
+  {
+   "id": "4621bc048a50",
+   "url": "https://cnevpost.com/2026/12/25/vw-exports-china-developed-id-era-9x-vietnam/?ref=rss",
+   "title": "VW exports China-developed NEV for first time as ID. ERA 9X hits Vietnam",
+   "snippet": "The ID. ERA 9X is the first foreign-brand extended-range model in Vietnam and Volkswagen's first smart connected vehicle launched in Southeast Asia. Read the full article on CnEVPost .",
+   "publisher": "CnEVPost",
+   "region": "동아시아",
+   "country": "중국",
+   "published": "2026-12-25T03:31:23+00:00",
+   "kind": "rss",
+   "area": "car",
+   "tags": [
+    "신차·현지출시",
+    "전동화"
+   ],
+   "new_topic": null,
+   "entities": [
+    "Volkswagen",
+    "ID. ERA 9X",
+    "Vietnam"
+   ],
+   "event": "vw-id-era-9x-vietnam-launch",
+   "score": 4,
+   "ko": "폭스바겐, 중국 개발 NEV 첫 수출… ID. ERA 9X 베트남 출시",
+   "story_country": "베트남",
+   "story_region": "동남아시아",
+   "novel_entities": [],
+   "novel": false,
+   "rank": 4.0,
+   "also": [],
+   "countries": [
+    "베트남"
+   ],
+   "resolved_url": "https://cnevpost.com/2026/12/25/vw-exports-china-developed-id-era-9x-vietnam/?ref=rss",
+   "basis": "body",
+   "title_ko": "폭스바겐, 중국 개발 전기차 ID. ERA 9X 베트남 출시…중국산 NEV 첫 수출",
+   "brief": "폭스바겐의 중국 합작사 SAIC 폭스바겐은 중국에서 개발·생산한 ID. ERA 9X를 베트남에 공식 출시했다고 금요일 발표했다. 회사는 이 차종이 폭스바겐의 중국산 신에너지차 첫 수출 사례이며, 베트남 시장에서 외국계 브랜드 최초의 주행거리 연장형(EREV) 전기차라고 밝혔다. 폭스바겐은 넓은 실내 공간과 레인지 익스텐더 기술이 베트남 가족의 이동 수요에 맞는다고 설명했다. 중국에서는 4월 25일 출시됐으며 Pro, Max, Ultra 3개 트림으로 판매되고, 공식 가이드 가격은 30만 9800위안에서 35만 9800위안(약 4만 6240달러)이라고 CnEVPost가 전했다.",
+   "why": "중국 개발 플랫폼을 해외 시장에 옮길 때 실내 공간 구성과 레인지 익스텐더 사양을 현지 가족 이용 패턴에 맞춰 조정하는 판단이 필요하다."
+  },
+  {
+   "id": "185e5bd42db9",
+   "url": "https://doi.org/10.21474/ijar01/24723",
+   "title": "INTELLIGENT DECISION ANALYTICS FOR MULTI-BRANCH SPARE PARTS DISTRIBUTION IN SAUDI ARABIA: A PROPOSED QLIK FRAMEWORK FOR INVENTORY REBALANCING IN AUTOMOTIVE AND HEAVY MACHINERY NETWORKS",
+   "snippet": "A spare parts branch may place an emergency order while another branch holds the product. A transfer can resolve the shortage only if the donor can still meet its own commitments and the shipment arrives on time. This critical review draws on thirty journal articles published between 2020 and 2025 to examine these conditions in Saudi automotive and heavy machinery distribution. The proposed framework links branch demand forecasts, supplier commitments and inventory reservations through a Qlik reporting design. A rolling-horizon model compares transfers, purchases and repairs subject to protected reserves and delivery constraints. In a hypothetical three-branch example, moving three units from the western branch costs SAR 240. Raising its protected reserve from six to eight units requires a second donor and an emergency purchase, bringing the incremental cost to SAR 500. Both scenarios me",
+   "publisher": "International Journal of Advanced Research",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-31",
+   "kind": "paper",
+   "authors": "Umar Riaz",
+   "area": "research",
+   "tags": [
+    "배송·물류",
+    "IT·SW·AI",
+    "서비스·인프라"
+   ],
+   "new_topic": null,
+   "entities": [
+    "Qlik",
+    "Saudi Arabia"
+   ],
+   "event": "saudi-spare-parts-inventory-rebalancing-qlik",
+   "score": 3,
+   "ko": "사우디아라비아 다지점 예비부품 유통을 위한 지능형 의사결정 분석: 자동차·중장비 네트워크 재고 재배분을 위한 Qlik 프레임워크 제안",
+   "story_country": "사우디아라비아",
+   "story_region": "서남아시아",
+   "novel_entities": [
+    "Qlik"
+   ],
+   "novel": true,
+   "rank": 4.5,
+   "also": [],
+   "countries": [
+    "사우디아라비아"
+   ],
+   "basis": "abstract",
+   "title_ko": "사우디 다지점 예비부품 재고 재배치 모델 제안…자동차·중장비 유통망 대상",
+   "brief": "Umar Riaz는 사우디아라비아 자동차 및 중장비 유통망의 예비부품 재고 재배치 방식을 다루는 리뷰 논문을 발표했다. 연구진은 2020~2025년 학술지 논문 30편을 검토하고, 지점 수요 예측·공급사 약속·재고 예약을 Qlik 보고 체계로 연결하는 틀을 제안했다. 가상의 3개 지점 사례에서 서부 지점 부품 3개를 옮기는 데 240사우디리얄(SAR)이 들고, 보호 재고를 6개에서 8개로 올리면 두 번째 공급 지점과 긴급 구매가 필요해 증가 비용이 500SAR이 된다고 제시했다.",
+   "why": "지점 간 부품 이동 비용과 보호 재고 기준이 긴급 발주 비용을 크게 좌우하므로, 현지 재고 정책 설계 시 이동 기준과 보호 재고 수준을 함께 정해야 한다."
+  },
+  {
+   "id": "b50cd27ec025",
+   "url": "https://doi.org/10.5281/zenodo.25528857",
+   "title": "TOWARDS COP31: LIFE-CYCLE CARBON FOOTPRINT OF ELECTRIC AND PETROL CARS IN TÜRKİYE AND THE ROLE OF RENEWABLE CHARGING",
+   "snippet": "Road transport is a major source of greenhouse gas emissions, and the shift to electric vehicles (EVs) is a key mitigation strategy as Türkiye hosts COP31 in 2026. However, the climate benefit of EVs depends on emissions embedded in battery production and on the carbon intensity of the electricity used for charging. This study compared the life-cycle carbon footprint of the Togg T10F Long Range (89.6 kWh lithium iron phosphate battery) with that of a petrol Toyota Corolla 1.5 and estimated the additional benefit of charging with renewable electricity. A simplified cradle-to-grave life-cycle assessment was conducted for a functional unit of 250,000 km, covering vehicle and battery production, well-to-wheel use-phase emissions and end-of-life. Real-world energy use was derived from WLTP values adjusted for driving conditions and charging losses, and the national consumption-point grid emis",
+   "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-22",
+   "kind": "paper",
+   "authors": "Eralp Şener",
+   "area": "research",
+   "tags": [
+    "전동화",
+    "지속가능성",
+    "충전"
+   ],
+   "new_topic": null,
+   "entities": [
+    "COP31",
+    "Türkiye",
+    "EV"
+   ],
+   "event": "turkiye-ev-lifecycle-carbon-footprint",
+   "score": 4,
+   "ko": "COP31을 향하여: 튀르키예 전기차와 휘발유차의 수명주기 탄소발자국 및 재생에너지 충전의 역할",
+   "story_country": "튀르키예",
+   "story_region": "서남아시아",
+   "novel_entities": [],
+   "novel": false,
+   "rank": 4.0,
+   "also": [],
+   "countries": [
+    "튀르키예"
+   ],
+   "basis": "abstract",
+   "title_ko": "튀르키예 전기차와 휘발유차 생애주기 탄소발자국 비교…재생에너지 충전 효과 분석",
+   "brief": "Eralp Şener는 튀르키예에서 Togg T10F Long Range(89.6kWh 리튬인산철 배터리)와 휘발유 Toyota Corolla 1.5의 생애주기 탄소발자국을 비교한 연구를 발표했다. 연구진은 25만km를 기능 단위로 삼아 차량·배터리 생산, 주행 단계 배출, 폐기를 단순화한 생애주기평가(LCA)를 수행했다. 전기차 에너지 사용량은 WLTP 수치에 주행 조건과 충전 손실을 반영해 산출했으며, 재생에너지로 충전할 때 추가로 얻는 이익도 추정했다. 연구는 튀르키예가 2026년 COP31을 개최하는 맥락에서 진행됐다.",
+   "why": "배터리 생산 단계 배출과 충전 전력의 탄소 집약도가 전기차 기후 효과를 좌우하므로, 배터리 사양 선택과 충전 인프라 계획을 함께 검토할 근거가 된다."
+  },
+  {
+   "id": "96f12c2819b2",
+   "url": "https://doi.org/10.1016/j.iref.2026.106299",
+   "title": "Sustainable business model innovation among manufacturing SMEs",
+   "snippet": "Manufacturing SMEs in Türkiye, particularly those with significant EU market interactions, must proactively adapt to evolving regulatory landscapes. These regulatory changes increasingly incorporate environmental sustainability requirements, such as energy efficiency, waste reduction, and low-carbon production processes. By aligning with EU regulations, Turkish businesses can enhance their credibility, meet investor expectations, and contribute to sustainable economic growth. This study is based on the sustainable business model (SBM) archetypes proposed by Bocken et al. (2014) and conducts quantitative research. The study aims to examine how eight archetypes based on three key components (technological, social, and organisational innovations) are adopted by SMEs in the manufacturing sector and the ensuing impact on their perceived financial performance. The study covers small and medium",
+   "publisher": "International Review of Economics & Finance",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-23",
+   "kind": "paper",
+   "authors": "Mine AYDEMİR, Tuba Bora Kılınçarslan, Kamuran Üstün, Ciarán Ó hAnnracháin",
+   "area": "research",
+   "tags": [
+    "지속가능성",
+    "비즈니스모델"
+   ],
+   "new_topic": null,
+   "entities": [
+    "Türkiye",
+    "EU"
+   ],
+   "event": "turkey-manufacturing-smes-sustainable-bm",
+   "score": 2,
+   "ko": "제조 중소기업의 지속가능한 비즈니스 모델 혁신",
+   "story_country": "튀르키예",
+   "story_region": "서남아시아",
+   "novel_entities": [],
+   "novel": false,
+   "rank": 2.0,
+   "also": [],
+   "countries": [
+    "튀르키예"
+   ],
+   "basis": "abstract",
+   "title_ko": "튀르키예 제조 중소기업, 지속가능 비즈니스 모델 혁신과 재무 성과 연관성 분석",
+   "brief": "Mine AYDEMİR 등 연구진은 튀르키예 제조 중소기업을 대상으로 한 정량 연구를 국제 학술지 International Review of Economics & Finance에 발표했다. 연구는 Bocken 등(2014)의 지속가능 비즈니스 모델 8개 유형을 기술·사회·조직 혁신 세 요소로 나눠 중소기업의 도입 실태를 살피고, 이것이 인지된 재무 성과에 미치는 영향을 분석했다. 특히 EU 시장과 거래가 많은 기업이 환경 규제 대응을 요구받는 상황을 배경으로 삼았다.",
+   "why": ""
+  },
+  {
+   "id": "cbafdddf29b5",
+   "url": "https://doi.org/10.1016/j.trd.2026.105800",
+   "title": "Charging allocation for battery-electric heavy-duty vehicles: A carrier-provider equilibrium model",
+   "snippet": "Road freight decarbonization can be advanced through battery-electric trucks (BETs) that preserve freight-system operating efficiency. However, charging remains a strategic bottleneck where technical feasibility, investment, stakeholder coordination, corridor demand, and infrastructure conditions cannot be separated. We develop a corridor-level carrier-provider equilibrium model for BET charging-facility allocation, integrating plug-in charging, battery swapping, and electric road systems (ERS). The model jointly represents carrier cost, provider pricing and capacity decisions, queueing dynamics, and hours-of-service (HoS) regulation. We apply the model to the Bavaria-Austria region. The analysis based on the 2026 freight demand case resulted in a mixed charging system, with plug-in charging serving 78% of electric freight trips and swapping serving 22%. Allocation performance is corrido",
+   "publisher": "Transportation Research Part D: Transport and Environment",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-22",
+   "kind": "paper",
+   "authors": "Wanrong Hu, Denissa Sari Darmawi Purba, Constantinos Antoniou, Yusak Octavius Susilo",
+   "area": "research",
+   "tags": [
+    "충전",
+    "상용차",
+    "배송·물류"
+   ],
+   "new_topic": null,
+   "entities": [
+    "battery-electric heavy-duty vehicles",
+    "carrier-provider equilibrium model"
+   ],
+   "event": "bet-heavy-duty-charging-allocation-model",
+   "score": 4,
+   "ko": "대형 전기 상용차의 충전 배분: 운송사-충전사 균형 모델",
+   "story_country": "글로벌",
+   "story_region": "글로벌",
+   "novel_entities": [
+    "battery-electric heavy-duty vehicles",
+    "carrier-provider equilibrium model"
+   ],
+   "novel": true,
+   "rank": 5.5,
+   "also": [],
+   "countries": [
+    "글로벌"
+   ],
+   "basis": "abstract",
+   "title_ko": "배터리 전기 대형트럭 충전 설비 배치 균형 모델 제안…바이에른–오스트리아 회랑 적용",
+   "brief": "Wanrong Hu 등 연구진은 Transportation Research Part D에 배터리 전기 대형트럭(BET)의 충전 설비 배치를 다루는 회랑 단위 운송사-공급자 균형 모델을 발표했다. 모델은 플러그인 충전, 배터리 교환, 전기도로시스템(ERS)을 함께 고려하고, 운송사 비용, 공급자 가격·용량, 대기 행렬, 운전시간 규제를 반영한다. 바이에른–오스트리아 지역에 2026년 화물 수요를 적용한 결과, 플러그인 충전이 전기 화물 운행의 78%, 배터리 교환이 22%를 맡는 혼합 체계가 도출됐다고 밝혔다.",
+   "why": "장거리 화물 운행에서 충전 방식을 혼합할 때 대기 시간과 운전시간 규제가 설비 배치를 좌우하므로, 차량 배터리 용량과 교환 호환성 설계 시 참고할 수 있다."
+  },
+  {
+   "id": "f2ad15ab4cf7",
+   "url": "https://arxiv.org/abs/2612.40223v1",
+   "title": "AoI-Aware Harmful Inter-Edge Model Relaying in Vehicular Edge Learning",
+   "snippet": "Multi-edge vehicular learning enables edge servers to exchange models without sharing raw vehicle data. However, a successfully delivered model can degrade the receiver's learning performance. We study harmful inter-edge relaying under non-IID data over a time-varying directed network, accounting for contact feasibility, transmission latency, decoding reliability, and age of information (AoI). Harmfulness is quantified by the receiver's cumulative risk gap between paired trajectories that accept or reject the same delivered model over a finite horizon. A smoothness-based analysis shows that equal-AoI relays can have opposite effects, depending on source-target alignment, model mismatch, and fusion weight. We further evaluate a receiver-side diagnostic plug-in that accepts, attenuates, or rejects delivered models using model sketches and probe estimates. On MNIST at non-IID level $α=0.5$,",
+   "publisher": "arXiv",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-24T03:02:50+00:00",
+   "kind": "paper",
+   "authors": "Juntong Liu, Kangkang Sun, Jianhua Li, Xiuzhen Chen",
+   "area": "research",
+   "tags": [
+    "IT·SW·AI",
+    "스마트시티",
+    "자율주행"
+   ],
+   "new_topic": null,
+   "entities": [
+    "vehicular edge learning"
+   ],
+   "event": "aoi-aware-inter-edge-model-relaying-vehicular",
+   "score": 3,
+   "ko": "차량 엣지 학습에서 AoI 인식 기반 유해 엣지 간 모델 중계",
+   "story_country": "글로벌",
+   "story_region": "글로벌",
+   "novel_entities": [
+    "vehicular edge learning"
+   ],
+   "novel": true,
+   "rank": 4.5,
+   "also": [],
+   "countries": [
+    "글로벌"
+   ],
+   "basis": "abstract",
+   "title_ko": "차량 엣지 학습에서 해로운 엣지 간 모델 중계, AoI 고려 분석",
+   "brief": "Juntong Liu 등 연구진은 arXiv에 공개한 논문에서, 다중 엣지 차량 학습 환경의 엣지 서버들이 원시 차량 데이터 없이 모델을 주고받을 때 정상적으로 전달된 모델이 수신 측 학습 성능을 떨어뜨릴 수 있다고 밝혔다. 연구진은 비독립동일분포(non-IID) 데이터와 시변 방향성 네트워크를 가정하고, 접촉 가능성·전송 지연·복호 신뢰도·정보 신선도(AoI)를 함께 고려했다. 해로움은 같은 모델을 수락하거나 거부한 두 궤적 간 누적 위험 격차로 정의했다.",
+   "why": "엣지 간 모델 수락·감쇠·거부 정책을 설계할 때 모델 신선도와 데이터 분포 차이를 함께 보는 수신 측 판단 로직이 필요하다는 점을 시사한다."
+  },
+  {
+   "id": "bcf0759733a0",
+   "url": "https://arxiv.org/abs/2612.40144v1",
+   "title": "Mobility General Intelligence: A Conceptual Exploration",
+   "snippet": "Mobility AI, exemplified by autonomous vehicles and drones, has made substantial progress and is increasingly deployed in the physical world, while the prevailing approach remains to train each model on large datasets collected for its particular embodiment and operating tasks. These diverse forms of mobility draw on largely shared knowledge of space, dynamics, interaction, and trajectory generation, yet individual mobility AI models still struggle to reuse what others have learned across embodiments and environments, as reflected in their limited adaptability and persistent long-tail failures. This gap suggests that, despite strong statistical performance, individual models may lack foundational mobility knowledge that helps human drivers adapt to unfamiliar vehicles and traffic with little practice. In this work, we call this shared underlying capacity mobility general intelligence (MG",
+   "publisher": "arXiv",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-24T01:19:48+00:00",
+   "kind": "paper",
+   "authors": "Xingyi He, Zhijie Qiao, Xujie Song, Zhong Cao, Henry X. Liu",
+   "area": "research",
+   "tags": [
+    "자율주행",
+    "IT·SW·AI",
+    "비즈니스모델"
+   ],
+   "new_topic": "모빌리티 AI 개념",
+   "entities": [
+    "Mobility AI",
+    "autonomous vehicles",
+    "drones"
+   ],
+   "event": "mobility-general-intelligence-concept",
+   "score": 3,
+   "ko": "모빌리티 일반 지능: 개념적 탐구",
+   "story_country": "글로벌",
+   "story_region": "글로벌",
+   "novel_entities": [
+    "Mobility AI",
+    "drones"
+   ],
+   "novel": true,
+   "rank": 4.5,
+   "also": [],
+   "countries": [
+    "글로벌"
+   ],
+   "basis": "abstract",
+   "title_ko": "이동성 범용 지능(MGI) 개념 제안",
+   "brief": "Xingyi He 등 연구진은 arXiv 논문에서 자율주행차와 드론 등 이동성 AI가 각 기체·과업별 대규모 데이터로 개별 학습되는 현재 접근의 한계를 지적했다. 연구진은 공간·동역학·상호작용·궤적 생성에 관한 지식이 여러 이동체에 공통으로 존재하지만 모델 간 재사용이 어렵다고 설명했다. 이에 이러한 공통 기반 능력을 '이동성 범용 지능(MGI)'이라 부르고 개념을 탐구했다.",
+   "why": ""
+  },
+  {
+   "id": "8cb18671a7ff",
+   "url": "https://arxiv.org/abs/2612.40033v1",
+   "title": "Adaptive Interconnection and Damping Assignment for a Class of UAVs",
+   "snippet": "An explicit interconnection and damping assignment passivity-based control (IDA-PBC) design is developed for six-degree-of-freedom, four-input unmanned aerial vehicles. A potential-shaping obstruction is first established: retaining the original inertia cannot yield a strict full-pose energy minimum at prescribed hover. A configuration-dependent desired inertia, a skew-symmetric interconnection, and an integrable shaped potential overcome this obstruction by solving both matching equations exactly. Nominal and adaptive regulation are then investigated for unknown mass and diagonal rotational inertia, with and without translational viscous drag. For positive, bounded but uncertain drag, an explicit damping-gain condition and a fully nonlinear strict Lyapunov estimate support direct mass-and-inertia adaptation. More significantly, in the drag-free case a composite passivity/prediction-erro",
+   "publisher": "arXiv",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-23T22:09:53+00:00",
+   "kind": "paper",
+   "authors": "M. Reza J. Harandi",
+   "area": "research",
+   "tags": [
+    "드론·항공이동",
+    "IT·SW·AI"
+   ],
+   "new_topic": null,
+   "entities": [
+    "IDA-PBC",
+    "UAV"
+   ],
+   "event": "adaptive-ida-pbc-uav",
+   "score": 3,
+   "ko": "일类 UAV를 위한 적응형 상호연결 및 감쇠 할당 제어",
+   "story_country": "글로벌",
+   "story_region": "글로벌",
+   "novel_entities": [
+    "IDA-PBC"
+   ],
+   "novel": true,
+   "rank": 4.5,
+   "also": [],
+   "countries": [
+    "글로벌"
+   ],
+   "basis": "abstract",
+   "title_ko": "6자유도 4로터 무인기의 적응형 IDA-PBC 제어 설계",
+   "brief": "M. Reza J. Harandi는 arXiv 논문에서 6자유도 4입력 무인항공기를 위한 명시적 상호연결·감쇠 할당 수동성 기반 제어(IDA-PBC) 설계를 제시했다. 연구진은 원래 관성을 유지하면 지정 호버 지점에서 엄격한 전자세 에너지 최소가 나올 수 없다는 장애를 먼저 확인했다. 이후 구성 의존 목표 관성과 비대칭 상호연결, 적분 가능한 성형 포텐셜을 도입해 두 매칭 방정식을 정확히 풀었다고 밝혔다. 질량과 대각 회전관성이 미지인 경우 적응 제어를 다루며, 병진 점성 항력의 유무에 따라 조건을 나눠 분석했다.",
+   "why": ""
+  },
+  {
+   "id": "d7aba6f1f643",
+   "url": "https://doi.org/10.5281/zenodo.25562757",
+   "title": "Driving Innovation in Automotive Industry- Patenting, Patent Portfolio & trends",
+   "snippet": "What if automotive innovation were analysed not by companies, but through the fundamental principles of physics driving technological advancement? This dissertation presents a physics-based approach to patent analytics in the automotive industry, examining technological innovation through three fundamental domains: Thermodynamics, Fluid Mechanics, and Electromagnetism. Unlike conventional patent landscape studies that primarily focus on companies, patent assignees, or IPC/CPC classifications, this research adopts a science-oriented perspective to investigate how fundamental physical principles contribute to technological innovation and the development of valuable patent portfolios. Using U.S.-focused patent data retrieved from Google Patents, the study examines granted patents across the three selected technological domains to identify patent filing trends, innovation patterns, leading p",
+   "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-23",
+   "kind": "paper",
+   "authors": "Arpita Sarkar",
+   "area": "research",
+   "tags": [
+    "비즈니스모델",
+    "IT·SW·AI"
+   ],
+   "new_topic": null,
+   "entities": [
+    "automotive patents"
+   ],
+   "event": "automotive-patent-trends-analysis",
+   "score": 3,
+   "ko": "자동차 산업 혁신 주도: 특허, 특허 포트폴리오 및 동향",
+   "story_country": "글로벌",
+   "story_region": "글로벌",
+   "novel_entities": [
+    "automotive patents"
+   ],
+   "novel": true,
+   "rank": 4.5,
+   "also": [],
+   "countries": [
+    "글로벌"
+   ],
+   "basis": "abstract",
+   "title_ko": "물리 원리 기반 자동차 특허 분석, 열역학·유체역학·전자기학 3개 분야",
+   "brief": "Arpita Sarkar는 Zenodo에 공개한 논문에서 기업이나 CPC 분류 대신 열역학, 유체역학, 전자기학이라는 물리 원리 관점으로 자동차 기술 특허를 분석했다고 밝혔다. 연구진은 Google Patents에서 수집한 미국 중심 특허 데이터를 활용해 세 분야의 등록 특허 출원 추세와 혁신 패턴, 주요 특허 포트폴리오를 살펴봤다.",
+   "why": ""
+  },
+  {
+   "id": "ecf8d8d04451",
+   "url": "https://doi.org/10.5445/ir/1000201171",
+   "title": "From Vehicles to Traffic Systems: A Structured Review of Automotive Digital Twins Across Operational Levels",
+   "snippet": "",
+   "publisher": "KITopen",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-23",
+   "kind": "paper",
+   "authors": "Oskar Fels, Hui Min Lee, Meryem Mahmoud, Sanja Lazarova‐Molnar",
+   "area": "research",
+   "tags": [
+    "IT·SW·AI",
+    "스마트시티",
+    "디자인프로세스·도구"
+   ],
+   "new_topic": null,
+   "entities": [
+    "automotive digital twin"
+   ],
+   "event": "automotive-digital-twin-review",
+   "score": 3,
+   "ko": "차량에서 교통 시스템까지: 운영 수준별 자동차 디지털 트윈 구조적 리뷰",
+   "story_country": "글로벌",
+   "story_region": "글로벌",
+   "novel_entities": [
+    "automotive digital twin"
+   ],
+   "novel": true,
+   "rank": 4.5,
+   "also": [],
+   "countries": [
+    "글로벌"
+   ],
+   "basis": "abstract",
+   "title_ko": "자동차 디지털 트윈 구조적 리뷰, 차량에서 교통 시스템까지",
+   "brief": "Oskar Fels 등 연구진은 KITopen에 공개한 리뷰 논문에서 자동차 디지털 트윈을 차량 단위에서 교통 시스템 단위까지 운영 수준별로 정리했다. 연구진은 여러 운영 수준에 걸친 디지털 트윈 연구를 구조적으로 검토했다.",
+   "why": ""
+  },
+  {
+   "id": "40ca7af92543",
+   "url": "https://doi.org/10.1016/j.ymssp.2026.115449",
+   "title": "Electromechanical modelling and dynamic analysis of the drive system of a battery-powered mining rack rail vehicle",
+   "snippet": "",
+   "publisher": "Mechanical Systems and Signal Processing",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-24",
+   "kind": "paper",
+   "authors": "Jianjian Yang, Zhaowei Li, Qiankun Huang, Zhe Song, yang yang, Tianci Zhang",
+   "area": "research",
+   "tags": [
+    "배터리",
+    "상용차"
+   ],
+   "new_topic": null,
+   "entities": [
+    "mining rack rail vehicle"
+   ],
+   "event": "battery-mining-rack-rail-vehicle-drive-dynamics",
+   "score": 3,
+   "ko": "배터리 구동 광산 랙레일 차량 구동계의 전기기계 모델링 및 동역학 분석",
+   "story_country": "글로벌",
+   "story_region": "글로벌",
+   "novel_entities": [
+    "mining rack rail vehicle"
+   ],
+   "novel": true,
+   "rank": 4.5,
+   "also": [],
+   "countries": [
+    "글로벌"
+   ],
+   "basis": "abstract",
+   "title_ko": "배터리 구동 광산 레일 차량 구동계의 전기기계 모델링과 동특성 분석",
+   "brief": "Jianjian Yang 등 연구진은 Mechanical Systems and Signal Processing에 발표한 논문에서 배터리 구동 광산용 랙레일 차량의 구동계를 전기기계적으로 모델링하고 동특성을 분석했다. 연구진은 구동계 전반의 동적 거동을 다뤘다.",
+   "why": ""
+  },
+  {
+   "id": "9a320f50be28",
+   "url": "https://doi.org/10.3390/math0004734461",
+   "title": "A Time-Dependent Variational Model for Trust Allocation in Shared Electric Vehicle Networks",
+   "snippet": "This paper introduces a novel equilibrium model for trust-based evaluation in shared electric vehicle platforms in a time-dependent setting. In the model, within a finite operational horizon, network accessibility varies over time, while each vehicle’s energy budget is acquired once and consumed progressively along its trajectory. We provide a time-dependent equilibrium definition through Lagrange multipliers and prove that it is equivalent to a variational inequality. To express the time dependence, we adopt the general Lebesgue space L2 as the functional setting. Lagrange multipliers play a fundamental role in characterizing the behavior of the equilibrium: those associated with the pointwise accessibility bounds vary over time, while the one associated with the cumulative energy constraint reduces to a scalar. Finally, qualitative properties are investigated, and a numerical example i",
+   "publisher": "Mathematics",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-23",
+   "kind": "paper",
+   "authors": "Sofia Giuffré, Attilio Marcianò",
+   "area": "research",
+   "tags": [
+    "전동화",
+    "비즈니스모델",
+    "IT·SW·AI"
+   ],
+   "new_topic": null,
+   "entities": [
+    "shared electric vehicle"
+   ],
+   "event": "time-dependent-trust-allocation-shared-ev",
+   "score": 3,
+   "ko": "공유 전기차 네트워크의 신뢰 할당을 위한 시간 의존 변분 모델",
+   "story_country": "글로벌",
+   "story_region": "글로벌",
+   "novel_entities": [
+    "shared electric vehicle"
+   ],
+   "novel": true,
+   "rank": 4.5,
+   "also": [],
+   "countries": [
+    "글로벌"
+   ],
+   "basis": "abstract",
+   "title_ko": "공유 전기차 네트워크의 시간 의존 신뢰 배분 균형 모델",
+   "brief": "Sofia Giuffré와 Attilio Marcianò는 Mathematics에 발표한 논문에서 시간 의존 설정의 공유 전기차 플랫폼용 신뢰 기반 평가 균형 모델을 제시했다. 유한한 운영 구간에서 네트워크 접근성이 시간에 따라 변하고, 각 차량의 에너지 예산은 한 번 확보된 뒤 궤적을 따라 점진적으로 소모된다고 설정했다. 연구진은 라그랑주 승수로 균형을 정의하고 이것이 변분 부등식과 동치임을 증명했으며, 시간 의존성을 표현하기 위해 일반 르베그 공간 L2를 함수 공간으로 사용했다. 수치 예제도 함께 제시했다.",
+   "why": ""
+  },
+  {
+   "id": "b8901ebdbc80",
+   "url": "https://doi.org/10.25916/sut.35461261",
+   "title": "Cross-Layer Security Analysis and Defence for Intelligent Mobility Ecosystems",
+   "snippet": "Some cars let drivers choose how closely to follow the vehicle ahead. In computer simulations, Minrui Yan showed that comparing the actual gap with the driver's chosen setting could reveal when the car was following too closely. A separate study found 16 previously unknown security weaknesses in six systems used by connected cars. The companies fixed all 16 after the research team reported them. The findings can help carmakers detect unsafe changes in following distance and limit what a single online service can control.",
+   "publisher": "Swinburne figshare (Swinburne University of Technology)",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-22",
+   "kind": "paper",
+   "authors": "Minrui Yan",
+   "area": "research",
+   "tags": [
+    "자율주행",
+    "IT·SW·AI",
+    "정책·규제"
+   ],
+   "new_topic": null,
+   "entities": [
+    "Minrui Yan"
+   ],
+   "event": "cross-layer-security-intelligent-mobility",
+   "score": 3,
+   "ko": "지능형 모빌리티 생태계의 교차계층 보안 분석 및 방어",
+   "story_country": "글로벌",
+   "story_region": "글로벌",
+   "novel_entities": [
+    "Minrui Yan"
+   ],
+   "novel": true,
+   "rank": 4.5,
+   "also": [],
+   "countries": [
+    "글로벌"
+   ],
+   "basis": "abstract",
+   "title_ko": "커넥티드카 보안 취약점 16건 발견, 제조사 전량 수정",
+   "brief": "Minrui Yan의 박사 연구에 따르면, 일부 차량은 운전자가 앞차와의 추종 간격을 선택할 수 있으며, 시뮬레이션에서 실제 간격과 설정값을 비교하면 과도하게 가까이 따라붙는 상황을 드러낼 수 있었다. 별도 연구팀은 커넥티드카에 쓰이는 6개 시스템에서 이전에 알려지지 않은 보안 취약점 16건을 찾아 보고했고, 제조사들이 이를 모두 수정했다고 전해졌다. 이 결과는 추종 거리의 위험한 변화를 탐지하고 단일 온라인 서비스가 제어할 수 있는 범위를 제한하는 데 활용될 수 있다.",
+   "why": "추종 간격 설정값과 실제 간격의 비교 로직을 ADAS 설계에 넣고, 원격 서비스 권한을 최소화하는 구조가 필요하다는 점을 보여준다."
+  },
+  {
+   "id": "6a140c3eef54",
+   "url": "https://doi.org/10.3389/fpubh.2026.1993333",
+   "title": "Rolling vibration transmissibility through a bicycle frame on different surfaces",
+   "snippet": "Objective European Directive 2002/44/EC establishes exposure action and limit values to protect workers from adverse health effects associated with vibration exposure during the working day. Cycling is increasingly used for commuting and occupational activities, yet rolling vibration transmitted from road surfaces to the bicycle frame remains poorly characterized. The objective of the study is to assess vibration transmissibility at the seatpost and handlebar of a city bicycle ridden on four urban and semi-urban surfaces (Smooth Asphalt, Ruined Asphalt, Paved Block, and Uneven Dirt Road) at four speeds. Methods A total of 56 healthy adults with cycling experience were randomly assigned to ride at 2.78, 4.17, 5.56, and 6.39 m/s continuously over a distance of approximately 2,500 m. Root-mean-square acceleration was recorded using triaxial accelerometers positioned at the seatpost and the ",
+   "publisher": "Frontiers in Public Health",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-24",
+   "kind": "paper",
+   "authors": "Angelo Rodio, Tommaso Di Libero, Enrico Marchetti, Annalisa D’Ermo, Raoul Di Giovanni, Stefano Monti",
+   "area": "research",
+   "tags": [
+    "마이크로모빌리티",
+    "인간공학"
+   ],
+   "new_topic": null,
+   "entities": [
+    "bicycle frame"
+   ],
+   "event": "bicycle-frame-vibration-transmissibility",
+   "score": 3,
+   "ko": "다양한 노면에서 자전거 프레임을 통한 회전 진동 전달률",
+   "story_country": "글로벌",
+   "story_region": "글로벌",
+   "novel_entities": [
+    "bicycle frame"
+   ],
+   "novel": true,
+   "rank": 4.5,
+   "also": [],
+   "countries": [
+    "글로벌"
+   ],
+   "basis": "abstract",
+   "title_ko": "자전거 프레임, 노면별 진동 전달 특성 분석",
+   "brief": "Frontiers in Public Health 연구진은 도시형 자전거 시트포스트와 핸들바에서 측정한 진동 전달률을 노면 4종과 주행 속도 4단계 조건에서 비교했다고 2026년 12월 24일 발표했다. 연구는 건강한 성인 56명을 대상으로 약 2,500m 구간을 2.78~6.39m/s 속도로 주행하게 하고 3축 가속도계로 제곱평균제곱根 가속도를 기록했다. 대상 노면은 매끄러운 아스팔트, 노후 아스팔트, 포장 블록, 요철 흙길이다. 연구진은 자전거 통근과 업무용 주행이 늘고 있지만 노면에서 프레임으로 전달되는 진동은 충분히 규명되지 않았다고 짚었다.",
+   "why": "노면 종류와 속도에 따라 안장과 핸들바로 전달되는 진동이 달라지므로, 시트포스트와 핸들바 주변 서스펜션이나 그립 완충 설계 기준을 노면 조건별로 잡는 데 참고가 될 수 있다."
+  },
+  {
+   "id": "c2e6fedfd632",
+   "url": "https://doi.org/10.1016/j.jclepro.2026.150227",
+   "title": "How do people see Sustainable Development Goals relate to electric cars? A study from a mature market",
+   "snippet": "This paper investigates how people perceive the importance of the Sustainable Development Goals and the impact of electric vehicles on achieving them. While electric vehicles are widely promoted for reducing emissions, their broader sustainability implications are highly complex and affect multiple aspects of sustainability. Collecting survey data from 458 car owners in Norway, a country with a very mature electric vehicles market, we assessed perceptions of all 17 Sustainable Development Goals and the perceived impact of electric vehicles on these goals. We applied descriptive statistics, t-tests, and cross-classified mixed models to identify psychological and demographic predictors, including pro-environmental attitudes, identification with all humanity, age, gender, income, and vehicle ownership. Results show that higher income, stronger pro-environmental attitudes, and greater identi",
+   "publisher": "Journal of Cleaner Production",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-23",
+   "kind": "paper",
+   "authors": "Franziska Gehlmann, Christian Andreas Klöckner",
+   "area": "research",
+   "tags": [
+    "전동화",
+    "지속가능성",
+    "정책·규제"
+   ],
+   "new_topic": null,
+   "entities": [
+    "Sustainable Development Goals",
+    "electric cars"
+   ],
+   "event": "sdg-perception-electric-cars-mature-market",
+   "score": 3,
+   "ko": "사람들은 지속가능발전목표(SDG)와 전기차를 어떻게 연결해 보는가: 성숙 시장 연구",
+   "story_country": "글로벌",
+   "story_region": "글로벌",
+   "novel_entities": [
+    "Sustainable Development Goals"
+   ],
+   "novel": true,
+   "rank": 4.5,
+   "also": [],
+   "countries": [
+    "글로벌"
+   ],
+   "basis": "abstract",
+   "title_ko": "노르웨이 전기차 소유자들의 지속가능발전목표 인식 조사",
+   "brief": "Journal of Cleaner Production에 실린 연구진은 노르웨이 자동차 소유자 458명을 대상으로 지속가능발전목표(SDG) 17개에 대한 중요도 인식과 전기차가 각 목표에 미치는 영향에 대한 인식을 설문 조사했다고 밝혔다. 분석에는 기술통계, t검정, 교차분류 혼합모형이 쓰였으며, 소득, 친환경 태도, 인류 전체와의 동일시 정도, 연령, 성별, 차량 보유 여부가 예측 변수로 포함됐다. 연구진은 소득이 높을수록, 친환경 태도가 강할수록, 인류와의 동일시가 강할수록 인식 수준이 높게 나타났다고 보고했다.",
+   "why": ""
+  },
+  {
+   "id": "323b5f71b5a2",
+   "url": "https://doi.org/10.21203/rs.3.rs-11950030/v1",
+   "title": "Custody records as a source of elemental data for material flow accounting of electric vehicle batteries: a method and an uncertainty analysis",
+   "snippet": "Material flow analysis of urban mining depends on data recorded when end-of-life batteries move through the reverse supply chain. In Brazil, waste manifests record only the gross mass of a shipment, and new legislation (Law 15,506/2026) requires an auditable traceability system without prescribing its design. We propose a custody-based accounting method for electric vehicle batteries. A per-battery ledger records double-signed hand-overs in an append-only, hash-chained log. A translator converts the manifest mass into recovered mass of Li, Ni, Co and Mn, using the lot's chemistry mix, and a transactional lock prevents double certification of recovered material. We quantify the benefit by Monte Carlo simulation with composition and recovery data from the literature, under three states of information: manifest mass only with an unknown fleet scenario, manifest mass with a known scenario, a",
+   "publisher": "Research Square",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-23",
+   "kind": "paper",
+   "authors": "Vamberto Oliveira de Souza",
+   "area": "research",
+   "tags": [
+    "배터리",
+    "지속가능성"
+   ],
+   "new_topic": null,
+   "entities": [
+    "electric vehicle batteries",
+    "material flow accounting"
+   ],
+   "event": "ev-battery-custody-records-material-flow",
+   "score": 3,
+   "ko": "전기차 배터리 보관 기록을 물질흐름 계정의 기초 데이터로: 방법과 불확실성 분석",
+   "story_country": "글로벌",
+   "story_region": "글로벌",
+   "novel_entities": [
+    "material flow accounting"
+   ],
+   "novel": true,
+   "rank": 4.5,
+   "also": [],
+   "countries": [
+    "글로벌"
+   ],
+   "basis": "abstract",
+   "title_ko": "전기차 배터리 재활용 물질흐름 산정을 위한 인수 기록 방법 제안",
+   "brief": "Research Square에 게재된 연구의 저자 Vamberto Oliveira de Souza는 브라질에서 폐배터리 역방향 공급망의 물질흐름 산정을 위해 배터리 단위 인수 원장 방식을 제안했다고 밝혔다. 현재 폐기물 매니페스트는 운송물의 총중량만 기록하는데, 이를 Li, Ni, Co, Mn의 회수 질량으로 환산하는 변환기와 중복 인증을 막는 잠금 장치가 방법의 핵심이다. 저자는 문헌 기반 조성·회수율 데이터로 몬테카를로 시뮬레이션을 수행해 정보 수준 세 가지 조건에서 효과를 정량화했다. 이 방법은 2026년 제정된 법률 제15,506호가 요구하는 감사 가능한 추적 체계를 충족하기 위한 것이라고 설명됐다.",
+   "why": ""
+  },
+  {
+   "id": "ef9c0996a2c4",
+   "url": "https://doi.org/10.15588/1607-6761-2026-4-7",
+   "title": "Assessment of the potential for using electric vehicle battery cells in energy storage systems",
+   "snippet": "Purpose. Conducting an analytical review of the technical and economic efficiency and safety aspects of alternative use of degraded spent electric vehicle batteries as part of stationary electrical energy storage installations based on assessing their residual resource, determining the suitability criteria for individual cells based on wear parameters, and analyzing the prospects for their integration into modern energy systems to increase the rational use of available resources, as well as to increase the energy efficiency of local energy systems in decentralization conditions. Methodology. The study applies a comprehensive approach that includes a comparative analysis of battery types and a systemic analysis of their degradation parameters (State of Health, internal resistance, self-discharge rate). Mathematical modeling methods of daily electricity consumption and generation profiles ",
+   "publisher": "Electrical Engineering and Power Engineering",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-23",
+   "kind": "paper",
+   "authors": "Yu.А. Papaika, О.G. Lysenko, O. V. Udovyk, P.P. Portianka",
+   "area": "research",
+   "tags": [
+    "배터리",
+    "지속가능성"
+   ],
+   "new_topic": null,
+   "entities": [
+    "electric vehicle battery cells",
+    "energy storage systems"
+   ],
+   "event": "ev-battery-cells-second-life-ess-assessment",
+   "score": 3,
+   "ko": "전기차 배터리 셀의 에너지저장장치 활용 가능성 평가",
+   "story_country": "글로벌",
+   "story_region": "글로벌",
+   "novel_entities": [
+    "electric vehicle battery cells",
+    "energy storage systems"
+   ],
+   "novel": true,
+   "rank": 4.5,
+   "also": [],
+   "countries": [
+    "글로벌"
+   ],
+   "basis": "abstract",
+   "title_ko": "퇴역 전기차 배터리 셀의 에너지저장장치 재활용 가능성 검토",
+   "brief": "우크라이나 연구진 Yu.А. Papaika 등은 Electrical Engineering and Power Engineering에 발표한 분석 리뷰에서 열화된 폐 전기차 배터리를 정치형 에너지저장장치로 재사용하는 방안을 검토했다. 연구는 건강상태(SoH), 내부저항, 자가방전율 같은 열화 지표를 기준으로 잔존 수명과 셀별 적합성 기준을 평가했다. 또한 일일 전력 소비·발전 프로파일의 수학적 모델링을 활용해 분산형 지역 에너지 시스템 통합 가능성을 분석했다.",
+   "why": ""
+  },
+  {
+   "id": "d16315c3fba6",
+   "url": "https://doi.org/10.1002/sus2.70122",
+   "title": "Advances in Recycling Processes for NCM and LFP Li‐Ion Batteries: From Pretreatment to Material Recovery",
+   "snippet": "Rapid growth in the market for electric vehicles and portable electronics has led to a surge in the production of Li‐ion batteries (LIBs) and an impending wave of end‐of‐life batteries. Recycling these batteries can mitigate environmental risks and enable the recovery of valuable materials. This article comprehensively reviews state‐of‐the‐art LIB recycling processes, focusing on the development of pretreatment techniques for diverse cathode chemistries. The chemistry‐specific nature of LIB recycling is emphasized, with nickel–cobalt–manganese (NCM) systems relying mainly on high‐value Ni and Co recovery, whereas lithium iron phosphate (LFP) systems require broader strategies based on Li recovery, graphite reuse, and direct regeneration. Subsequently, the key process stages, including mechanical pretreatment, physical separation, pyrometallurgical and hydrometallurgical recovery, froth f",
+   "publisher": "SusMat",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-24",
+   "kind": "paper",
+   "authors": "Heebo Ha, Noemí Aguiló‐Aguayo, Tung Pham, Zungsun Choi, Martina Petraniková, Byungil Hwang",
+   "area": "research",
+   "tags": [
+    "배터리",
+    "지속가능성",
+    "제조·3D프린팅"
+   ],
+   "new_topic": null,
+   "entities": [
+    "NCM",
+    "LFP",
+    "Li-ion batteries"
+   ],
+   "event": "ncm-lfp-battery-recycling-advances",
+   "score": 3,
+   "ko": "NCM·LFP 리튬이온 배터리 재활용 공정의 발전: 전처리부터 소재 회수까지",
+   "story_country": "글로벌",
+   "story_region": "글로벌",
+   "novel_entities": [
+    "Li-ion batteries"
+   ],
+   "novel": true,
+   "rank": 4.5,
+   "also": [],
+   "countries": [
+    "글로벌"
+   ],
+   "basis": "abstract",
+   "title_ko": "NCM·LFP 리튬이온 배터리 재활용 공정 기술 리뷰",
+   "brief": "SusMat에 실린 리뷰 논문은 NCM과 LFP 리튬이온 배터리의 최신 재활용 공정을 전처리부터 소재 회수까지 정리했다고 2026년 12월 24일 발표했다. 저자들은 NCM계는 고부가 Ni·Co 회수가 중심이고, LFP계는 Li 회수, 흑연 재사용, 직접 재생 등 더 넓은 전략이 필요하다고 짚었다. 기계적 전처리, 물리적 선별, 건식·습식 제련 회수, 부유선별 등 주요 공정 단계도 함께 검토했다.",
+   "why": ""
+  },
+  {
+   "id": "818857413e41",
+   "url": "https://arxiv.org/abs/2612.39914v1",
+   "title": "The Effects of Alcohol Intoxication on E-Scooter Riding Performance",
+   "snippet": "Alcohol intoxication is assumed to be a major contributing factor behind crashes, injuries, and fatalities among e-scooter riders. However, little is known about how exactly alcohol affects rider behavior that may lead to such crashes. Such knowledge may help prevent crashes, for example, by enabling smart technology that could be installed on e-scooters to detect a drunk rider and react appropriately. While a limited number of studies have shown how alcohol degrades cycling performance, drunk riding of e-scooters has not yet received the same level of attention. In this work, we present data from a treadmill experiment with an e-scooter and 19 participants who were intoxicated from sober to a target blood alcohol concentration of 0.5 permille and 0.8 permille. Participants and vehicle were equipped with motion capture, eye-tracking, and inertial measurement units (IMUs). Results showed ",
+   "publisher": "arXiv",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-23T20:00:24+00:00",
+   "kind": "paper",
+   "authors": "Alexander Rasch, Ali Mohammadi, Andrea de Bejczy, Tianyou Li, Marco Dozza",
+   "area": "research",
+   "tags": [
+    "마이크로모빌리티",
+    "교통약자·접근성",
+    "정책·규제"
+   ],
+   "new_topic": null,
+   "entities": [
+    "e-scooter"
+   ],
+   "event": "alcohol-e-scooter-riding-performance",
+   "score": 4,
+   "ko": "음주가 전동 킥보드 주행 성능에 미치는 영향",
+   "story_country": "글로벌",
+   "story_region": "글로벌",
+   "novel_entities": [],
+   "novel": false,
+   "rank": 4.0,
+   "also": [
+    {
+     "publisher": "arXiv",
+     "url": "https://openalex.org/W7254366695",
+     "country": "글로벌"
+    }
+   ],
+   "countries": [
+    "글로벌"
+   ],
+   "basis": "abstract",
+   "title_ko": "음주가 전동킥보드 주행 성능에 미치는 영향 실험",
+   "brief": "arXiv에 공개된 연구진 Alexander Rasch 등은 참가자 19명을 대상으로 트레드밀 위에서 전동킥보드를 타는 실험을 진행해 음주 상태에서의 주행 성능을 살폈다고 밝혔다. 참가자는 혈중알코올농도 0.5‰와 0.8‰를 목표로 술을 마셨고, 참가자와 차량에는 모션캡처, 시선추적, 관성측정장치(IMU)가 부착됐다. 연구진은 음주가 운전자 행동에 어떻게 영향을 주는지 파악하면 음주 운전자를 감지하는 차량 내 기술 개발에 도움이 될 수 있다고 설명했다.",
+   "why": "음주 상태에서 달라지는 주행 행동을 파악하면 킥보드에 음주 감지 센서나 개입 기능을 넣을 때 필요한 입력 신호를 정하는 데 참고가 될 수 있다."
+  },
+  {
+   "id": "c10cc6a5fdf9",
+   "url": "https://doi.org/10.1080/10095020.2026.2774040",
+   "title": "Under-canopy unmanned aerial vehicle for forest observations",
+   "snippet": "In situ forest observations provide spatially explicit information for ecosystem management and monitoring, such as stand structure, species composition, and site conditions. Conventional in situ observations, however, face many critical challenges, ranging from high labor demands and logistical and financial constraints to protocol inconsistencies and limited repeat-survey capacity, all of which can undermine data accuracy, completeness, and timeliness. Over the past two decades, close-range sensing has evolved quickly, providing new solutions that reduce manual field workload and improve the accuracy, automation, and level of detail of in situ digitization. Under-canopy unmanned aerial vehicles (UAVs) are one of the latest advances, integrating multiple lightweight sensing and navigation sensors onto an aerial platform to enable observations beneath forest canopies. Such platforms have",
+   "publisher": "Geo-spatial Information Science",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-24",
+   "kind": "paper",
+   "authors": "Xinlian Liang, Guangzu Liu, Xintong Dou, Eric Hyyppä, Väinö Karjalainen, Niko Koivumäki",
+   "area": "research",
+   "tags": [
+    "드론·항공이동",
+    "농어촌·다목적"
+   ],
+   "new_topic": null,
+   "entities": [
+    "UAV"
+   ],
+   "event": "under-canopy-uav-forest-observation",
+   "score": 4,
+   "ko": "산림 관측을 위한 수관 아래 비행하는 무인항공기",
+   "story_country": "글로벌",
+   "story_region": "글로벌",
+   "novel_entities": [],
+   "novel": false,
+   "rank": 4.0,
+   "also": [],
+   "countries": [
+    "글로벌"
+   ],
+   "basis": "abstract",
+   "title_ko": "숲 천개 아래를 비행하는 무인기로 산림 관측",
+   "brief": "Geo-spatial Information Science에 게재된 연구진 Xinlian Liang 등은 수관 아래에서 비행하는 무인항공기(UAV)를 활용한 산림 현장 관측 방법을 소개했다. 저자들은 인력 부담과 비용, 조사 절차의 불일치 같은 기존 현장 관측의 한계를 지적했다. 이 플랫폼은 가벼운 여러 센서와 항법 장치를 하나의 기체에 통합해 임분 구조, 수종 구성, 입지 조건을 측정하도록 설계됐다고 설명했다.",
+   "why": ""
+  },
+  {
+   "id": "42c281354306",
+   "url": "https://doi.org/10.1016/j.jtrangeo.2026.104939",
+   "title": "Railway transfer penalties and micromobility use: Evidence from Tokyo",
+   "snippet": "",
+   "publisher": "Journal of Transport Geography",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-24",
+   "kind": "paper",
+   "authors": "Junya Kumagai, Hiroaki Sawada, Sunbin Yoo, Shunsuke Managi",
+   "area": "research",
+   "tags": [
+    "마이크로모빌리티",
+    "대중교통",
+    "스마트시티"
+   ],
+   "new_topic": null,
+   "entities": [
+    "Tokyo"
+   ],
+   "event": "tokyo-rail-transfer-micromobility",
+   "score": 4,
+   "ko": "도쿄의 철도 환승 페널티와 마이크로모빌리티 이용",
+   "story_country": "일본",
+   "story_region": "동아시아",
+   "novel_entities": [],
+   "novel": false,
+   "rank": 4.0,
+   "also": [],
+   "countries": [
+    "일본"
+   ],
+   "basis": "abstract",
+   "title_ko": "철도 환승 페널티와 마이크로모빌리티 이용: 도쿄 사례 연구",
+   "brief": "구마가이 준야 등 연구진은 Journal of Transport Geography에 발표한 논문에서 도쿄의 철도 환승 페널티가 마이크로모빌리티 이용과 어떤 관계가 있는지 실증 자료로 분석했다고 밝혔다. 게재일은 2026년 12월 24일이다. 본문 요약이 공개되지 않아 구체적인 분석 결과는 확인할 수 없다.",
+   "why": "철도 환승 구간의 불편이 공유 전동킥보드·자전거 같은 1차·최종 구간 수단 수요와 연결될 수 있어, 역세권 주차 공간과 기기 배치 기획에 참고할 만하다."
+  },
+  {
+   "id": "7acfdf1df9e8",
+   "url": "https://doi.org/10.5445/ir/1000201100",
+   "title": "Utilising in-vehicle screens for a colour-based HMI to improve the safety and comfort of the driver in the context of ADAS",
+   "snippet": "The rapid development of automated driving brings new challenges like the driver- vehicle-interaction in critical takeover scenarios. Some associated risks can be mitigated by an effective Human-Machine-Interface (HMI) design. HMIs based on ambient lighting showed positive effects on takeover performance. This research set out to analyse whether these effects could be achieved using existing displays instead for wider applicability in more vehicles. A within-subject driving simulator experiment was conducted that compared three different multimodal HMI prototypes: one based on text and symbols, a colour-based one in the screen and a colour-based one with added ambient lighting, each combined with a sound signal. Each prototype was evaluated under varying cognitive demands with respect to takeover performance, workload, trust, acceptance, and user experience. Results revealed no statistic",
+   "publisher": "KITopen",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-23",
+   "kind": "paper",
+   "authors": "Linus Kunzmann, Sofie Ehrhardt, Florian Schmidt, Barbara Deml",
+   "area": "research",
+   "tags": [
+    "실내·HMI",
+    "자율주행",
+    "인간공학"
+   ],
+   "new_topic": null,
+   "entities": [
+    "ADAS",
+    "HMI"
+   ],
+   "event": "colour-hmi-in-vehicle-screens-adas",
+   "score": 4,
+   "ko": "ADAS에서 운전자의 안전과 편안함 향상을 위한 차내 스크린 기반 색상 HMI 활용",
+   "story_country": "글로벌",
+   "story_region": "글로벌",
+   "novel_entities": [],
+   "novel": false,
+   "rank": 4.0,
+   "also": [],
+   "countries": [
+    "글로벌"
+   ],
+   "basis": "abstract",
+   "title_ko": "ADAS 운전자 안전·편안함 위해 차내 화면 활용한 색상 기반 HMI 연구",
+   "brief": "린누스 쿤츠만 등 KIT 연구진은 자율주행 인계(takeover) 상황에서 차내 디스플레이를 이용한 색상 기반 HMI가 운전자 안전과 편안함을 높일 수 있는지 주행 시뮬레이터 실험으로 비교했다. 텍스트·기호형, 화면 색상형, 화면 색상에 앰비언트 조명을 더한 형태를 소리 신호와 함께 시험했다. 실험은 피험자 내 설계로 진행됐으며, 인지 부하 조건을 달리하며 인계 성능, 작업 부하, 신뢰, 수용성, 사용자 경험을 평가했다.",
+   "why": "별도 앰비언트 조명 없이 기존 화면만으로 인계 경고를 구현할 수 있는지가 쟁점이어서, 하드웨어 추가 없이 계기판·센터 디스플레이에 경고 체계를 설계할 때 참고가 된다."
+  },
+  {
+   "id": "27c1f606ec80",
+   "url": "https://doi.org/10.48550/arxiv.2612.37975",
+   "title": "Talking with Cars: Situational Companionship in Pedestrian-Autonomous Vehicle Interaction",
+   "snippet": "Autonomous Vehicles (AVs) normally communicate with pedestrians through vehicle motion or external displays. Road interactions, however, are reciprocal as people may want to initiate requests and look for acknowledgments. We proposed Talking with Cars as an optional way for pedestrians to ask an approaching vehicle to stop and see its response. An Augmented Reality (AR) headset captures speech and displays vehicle state. Vehicle-to-Everything (V2X) messages carried over ITS-G5 relay the request to a physical vehicle, which retains control of the maneuver. Twenty participants encountered a physical autonomous vehicle on a restricted outdoor road under three conditions. They wore the headset without feedback, with an AR approach warning, and with the same warning plus a spoken stop request and visual acknowledgment of yielding. Participants reported lower self-perceived workload with appro",
+   "publisher": "arXiv",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-22",
+   "kind": "paper",
+   "authors": "André Clérigo, Maximilian Schrapel, Gonçalo Silva, Pedro Rito, Susana Sargento, Alexey Vinel",
+   "area": "research",
+   "tags": [
+    "자율주행",
+    "외장디자인",
+    "인간공학"
+   ],
+   "new_topic": null,
+   "entities": [
+    "Autonomous Vehicles",
+    "pedestrian"
+   ],
+   "event": "av-pedestrian-situational-companionship-study",
+   "score": 4,
+   "ko": "차량과 대화하기: 자율주행차-보행자 상호작용에서의 상황적 동반감",
+   "story_country": "글로벌",
+   "story_region": "글로벌",
+   "novel_entities": [],
+   "novel": false,
+   "rank": 4.0,
+   "also": [],
+   "countries": [
+    "글로벌"
+   ],
+   "basis": "abstract",
+   "title_ko": "보행자가 자율주행차와 대화하는 '상황적 동반' 상호작용 실험",
+   "brief": "클레리고 안드레 등 연구진은 보행자가 접근하는 자율주행차에 정지를 요청하고 응답을 확인할 수 있는 'Talking with Cars' 방식을 제안했다. AR 헤드셋이 음성을 수집하고 차량 상태를 표시하며, ITS-G5 기반 V2X 메시지가 요청을 실제 차량에 전달하고 차량이 주행 제어권을 유지한다. 20명의 참가자가 제한된 야외 도로에서 세 가지 조건으로 실제 자율주행차를 만났으며, 연구진은 음성 요청과 시각적 양보 확인이 더해진 조건에서 참가자가 스스로 느끼는 작업 부하가 더 낮았다고 보고했다.",
+   "why": "보행자의 외부 HMI로 AR 헤드셋이나 음성 요청 기능을 고려할 때, 차량 외부 디스플레이와 확인 피드백을 어떻게 구성할지에 대한 근거가 된다."
+  },
+  {
+   "id": "d66e8a662ba4",
+   "url": "https://doi.org/10.3390/en0004638485",
+   "title": "Robust Backstepping-Multiscalar Control of a Five-Phase Interior Permanent Magnet Synchronous Motor Using Stator Flux",
+   "snippet": "This paper proposes a multiscalar backstepping control approach based on the stator flux for a five-phase interior permanent magnet synchronous motor (IPMSM) drive system. This proposed control approach exploits the benefit of multiscalar control, which provides decoupled regulation of the stator flux and electromagnetic torque along with the backstepping technique. The proposed control solution is developed directly in the stationary reference frame. The backstepping-based control approach is used for stator flux and electromagnetic torque regulation with better tracking and robustness to the changing operating conditions. The five-phase system offers greater freedom and torque capacity compared to conventional three-phase systems. The proposed control approach is tested under various operating conditions, including speed and torque changes. The proposed multiscalar backstepping control",
+   "publisher": "Energies",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-22",
+   "kind": "paper",
+   "authors": "Deepak Vyas, Marcin Morawiec, A. Jąderko, Siddharth Joshi",
+   "area": "research",
+   "tags": [
+    "전동화",
+    "IT·SW·AI"
+   ],
+   "new_topic": null,
+   "entities": [
+    "five-phase IPMSM"
+   ],
+   "event": "five-phase-ipmsm-backstepping-control",
+   "score": 2,
+   "ko": "고정자 자속 기반 5상 영구자석 동기전동기의 강인한 백스테핑-멀티스칼라 제어",
+   "story_country": "글로벌",
+   "story_region": "글로벌",
+   "novel_entities": [
+    "five-phase IPMSM"
+   ],
+   "novel": true,
+   "rank": 3.5,
+   "also": [],
+   "countries": [
+    "글로벌"
+   ],
+   "basis": "abstract",
+   "title_ko": "5상 매입형 영구자석 동기모터의 고정자 자속 기반 강건 제어 기법",
+   "brief": "데피크 비아스 등 연구진은 Energies에 발표한 논문에서 5상 IPMSM 구동계를 위한 고정자 자속 기반 다중스칼라 백스텝 제어 기법을 제안했다. 고정자 자속과 전자기 토크를 분리해 조절하는 다중스칼라 제어에 백스텝 기법을 결합했으며, 정지 좌표계에서 직접 설계했다. 속도와 토크 변화를 포함한 여러 운전 조건에서 시험했다고 밝혔다.",
+   "why": "3상 대비 토크 여유가 큰 5상 구동계를 전동 파워트레인에 적용할 때, 운전 조건 변화에 대한 제어 강건성을 검토하는 기초 자료가 된다."
+  },
+  {
+   "id": "18dc4a2be7ff",
+   "url": "https://arxiv.org/abs/2612.41175v1",
+   "title": "Strategic UAV Traffic Management For Inter-Operator Systems",
+   "snippet": "The growing low-altitude economy makes unmanned aerial vehicle (UAV) operations pivotal to urban mobility, yet sharing airspace among competing operators poses a challenge to commercial privacy. While centralized strategic management ensures flight safety, a single cost model cannot satisfy operators' distinct commercial preferences. This study proposes a two-tier decentralized strategic management aligned with the FAA's concept of operations. Operators plan locally via a cooperative heuristic shaped by their own commercial preferences, while a service provider arbitrates cross-operator conflicts through a rule-based protocol without observing those preferences. In a city-scale simulation with three heterogeneous operators, no uniformly imposed weight profile under centralized management can satisfy all operators, whereas the decentralized one satisfies each. To our knowledge, this is am",
+   "publisher": "arXiv",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-24T16:00:10+00:00",
+   "kind": "paper",
+   "authors": "Yan-Wei Chen, Li-Hsing Yen, K. I. Wong",
+   "area": "research",
+   "tags": [
+    "드론·항공이동",
+    "정책·규제"
+   ],
+   "new_topic": null,
+   "entities": [
+    "UAV"
+   ],
+   "event": "uav-traffic-management-inter-operator",
+   "score": 3,
+   "ko": "사업자 간 시스템을 위한 전략적 UAV 교통관리",
+   "story_country": "글로벌",
+   "story_region": "글로벌",
+   "novel_entities": [],
+   "novel": false,
+   "rank": 3.0,
+   "also": [],
+   "countries": [
+    "글로벌"
+   ],
+   "basis": "abstract",
+   "title_ko": "복수 운영사 간 UAV 교통관리를 위한 2단계 분산 전략 구조",
+   "brief": "천옌웨이 등 연구진은 저고도 경제 확대에 따라 여러 UAV 운영사가 공역을 공유하는 상황을 위해 2단계 분산 전략 관리 구조를 제안했다. 운영사는 자신의 상업적 선호를 반영한 협력형 휴리스틱으로 로컬 비행 계획을 세우고, 서비스 제공자는 운영사의 선호를 보지 않고 규칙 기반 프로토콜로 충돌을 조정한다. 연구진은 세 개의 이질적 운영사를 둔 도시 규모 시뮬레이션에서, 중앙 관리 방식은 모든 운영사를 만족시키는 단일 가중치가 없었지만 분산 방식은 각 운영사를 모두 만족시켰다고 보고했다.",
+   "why": "운영사별 비행 우선순위와 기밀성을 함께 고려해야 하는 도심 UAM·물류 공역 설계에서, 중앙 집중형 규칙과 분산형 협의 구조 중 무엇을 택할지 판단하는 근거가 된다."
+  },
+  {
+   "id": "07d849e6bcf7",
+   "url": "https://arxiv.org/abs/2612.40678v1",
+   "title": "Handover-Enabled Multi-Timescale Service Offloading in Vehicular Edge Computing",
+   "snippet": "Vehicular edge computing (VEC) is a critical enabler of low-latency and computation-intensive vehicular applications by offloading tasks from vehicles to edge servers. However, the dynamic nature of vehicular networks poses significant challenges to task offloading schemes. In particular, efficient schemes should address the migration of tasks due to vehicle handover in a mixed-timescale manner, as the computational and radio resources need to be allocated in different timescales. This paper proposes a robust task offloading scheme for VEC within the open radio access network (O-RAN) architecture. The proposed scheme integrates large timescale computational resource allocation (CRA) with moderate timescale task partitioning and small timescale radio resource allocation (RRA) using O-RAN's hierarchical control framework. Our scheme minimizes the network-wide resources under latency constr",
+   "publisher": "arXiv",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-24T09:42:24+00:00",
+   "kind": "paper",
+   "authors": "Mohsen Tajallifar, Hamid Saeedi, Nizar Zorba, Nader Mokari",
+   "area": "research",
+   "tags": [
+    "IT·SW·AI",
+    "자율주행"
+   ],
+   "new_topic": null,
+   "entities": [
+    "Vehicular Edge Computing"
+   ],
+   "event": "vehicular-edge-handover-offloading",
+   "score": 3,
+   "ko": "차량 엣지 컴퓨팅에서 핸드오버를 고려한 다중 시간척도 서비스 오프로딩",
+   "story_country": "글로벌",
+   "story_region": "글로벌",
+   "novel_entities": [],
+   "novel": false,
+   "rank": 3.0,
+   "also": [],
+   "countries": [
+    "글로벌"
+   ],
+   "basis": "abstract",
+   "title_ko": "차량 핸드오버를 고려한 O-RAN 기반 차량 엣지 컴퓨팅 작업 오프로딩 기법",
+   "brief": "모센 타잘리파르 등 연구진은 차량 엣지 컴퓨팅에서 차량 핸드오버로 발생하는 작업 이동을 다루는 강건한 작업 오프로딩 기법을 제안했다. 이 기법은 O-RAN 계층 제어 구조 안에서 대시간 척도의 연산 자원 할당, 중간 척도의 작업 분할, 소시간 척도의 무선 자원 할당을 통합한다. 연구진은 지연 제약 아래에서 네트워크 전체 자원을 최소화하는 것을 목표로 했다고 밝혔다.",
+   "why": ""
+  },
+  {
+   "id": "bc2e17866984",
+   "url": "https://arxiv.org/abs/2612.40285v1",
+   "title": "Physics-informed Anomaly Detection for Unmanned Aerial Vehicles",
+   "snippet": "The secure operation of Unmanned Aerial Vehicle (UAV) systems requires assurance of safety and reliability. However, their security aspect can be challenged by various unexpected anomalies, which can significantly compromise a UAV's performance or lead to catastrophic failures. The UAV's runtime safety assurance in dynamic environments remains an open problem. To address this challenge, we propose a novel physics-informed anomaly detection framework called Physics-informed Prediction for Detection (PIPD) and instantiate the framework into two specific models, PIPD$_{\\text{all}}$ and PIPD$_{\\text{res}}$. The proposed framework efficiently integrates the knowledge of physical dynamics into a deep anomaly detection model, exhibiting significantly better detection accuracies and a superior generalization ability to unseen anomalies. Unlike typical physics-informed frameworks, which often sha",
+   "publisher": "arXiv",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-24T04:17:52+00:00",
+   "kind": "paper",
+   "authors": "Yifan Guo, Kartik A. Pant, Inseok Hwang",
+   "area": "research",
+   "tags": [
+    "드론·항공이동",
+    "자율주행",
+    "IT·SW·AI"
+   ],
+   "new_topic": null,
+   "entities": [
+    "UAV"
+   ],
+   "event": "physics-informed-uav-anomaly-detection",
+   "score": 3,
+   "ko": "무인항공기(UAV) 시스템을 위한 물리 기반 이상 탐지",
+   "story_country": "글로벌",
+   "story_region": "글로벌",
+   "novel_entities": [],
+   "novel": false,
+   "rank": 3.0,
+   "also": [],
+   "countries": [
+    "글로벌"
+   ],
+   "basis": "abstract",
+   "title_ko": "무인항공기 이상 탐지를 위한 물리 정보 기반 예측 프레임워크",
+   "brief": "구이판 등 연구진은 무인항공기(UAV)의 런타임 안전성 확보를 위해 PIPD(Physics-informed Prediction for Detection)라는 물리 정보 기반 이상 탐지 프레임워크를 제안했다. 물리 동역학 지식을 딥러닝 이상 탐지 모델에 통합하며, PIPD_all과 PIPD_res 두 모델로 구현했다고 밝혔다. 연구진은 기존 방식보다 탐지 정확도가 크게 높고 학습되지 않은 이상에도 더 잘 일반화된다고 보고했다.",
+   "why": ""
+  },
+  {
+   "id": "a5f636a3e36c",
+   "url": "https://doi.org/10.1016/j.jii.2026.101270",
+   "title": "Governing agentic AI decision rights in digitally integrated automotive supply chains",
+   "snippet": "Agentic artificial intelligence is extending industrial information systems from prediction and recommendation toward goal-directed action, yet the transfer of decision authority remains uneven across supply chain processes. This study develops a decision-right framework for determining where Agentic AI can act and what level of human oversight should accompany that delegation in digitally integrated automotive supply chains. Seven decision rights are evaluated against 15 criteria grouped into Delegation Readiness, Oversight Criticality and Governance Capability. Three stakeholder-group collective assessments are represented using spherical fuzzy sets; Spherical Fuzzy Indifference Threshold‑based Attribute Ratio Analysis (SF-ITARA) derives criterion weights, Spherical Fuzzy Technique for Order Preference by Similarity to Ideal Solution (SF-TOPSIS) evaluates delegation suitability, and a ",
+   "publisher": "Journal of Industrial Information Integration",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-22",
+   "kind": "paper",
+   "authors": "Ertugrul Ayyildiz",
+   "area": "research",
+   "tags": [
+    "배송·물류",
+    "IT·SW·AI",
+    "정책·규제"
+   ],
+   "new_topic": null,
+   "entities": [
+    "agentic AI",
+    "automotive supply chain"
+   ],
+   "event": "agentic-ai-governance-automotive-supply-chain",
+   "score": 3,
+   "ko": "디지털 통합 자동차 공급망에서 에이전트형 AI 의사결정권 거버넌스",
+   "story_country": "글로벌",
+   "story_region": "글로벌",
+   "novel_entities": [],
+   "novel": false,
+   "rank": 3.0,
+   "also": [],
+   "countries": [
+    "글로벌"
+   ],
+   "basis": "abstract",
+   "title_ko": "자동차 공급망에서 에이전틱 AI 의사결정권 위임 기준 연구",
+   "brief": "에르투을을 아이디즈 연구자는 Journal of Industrial Information Integration에 발표한 논문에서 디지털로 연결된 자동차 공급망 내 에이전틱 AI가 어떤 결정을 실행할 수 있고 어느 정도의 사람 감독이 필요한지 판단하는 의사결정권 프레임워크를 제시했다. 7개 의사결정권을 15개 기준으로 평가했으며, 세 이해관계자 집단의 평가를 구면 퍼지 집합으로 표현했다. 기준 가중치는 SF-ITARA로, 적합성 순위는 SF-TOPSIS로 산출했다고 밝혔다.",
+   "why": ""
+  },
+  {
+   "id": "55fca3f2f74c",
+   "url": "https://doi.org/10.48550/arxiv.2612.39242",
+   "title": "Linear Stability of Homogeneous Vehicle Traffic in the Framework of Three-Phase Traffic Theory",
+   "snippet": "We prove analytically that any steady flow state within the two-dimensional (2D) indifferent zone of car-following---bounded by the synchronization space gap and the safe space gap---is linearly stable regardless of flow rate, density, vehicle speed, or arbitrary random heterogeneity in inter-vehicle space gaps across the platoon. These results substantiate the core stability postulates of three-phase traffic theory and clarify the nucleation nature of phase transitions previously observed in microscopic three-phase simulations. Furthermore, we identify a speed disturbance mode with a zero growth rate (\\(λ_0 = 0\\)), corresponding to a uniform shift in the steady speed of the entire vehicle platoon. Although mathematically simple, this neutral zero-eigenvalue mode provides the exact physical mechanism allowing a platoon with general, spatially heterogeneous space gaps in free or synchroni",
+   "publisher": "arXiv",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-23",
+   "kind": "paper",
+   "authors": "Boris S. Kerner, Sergey L. Klenov",
+   "area": "research",
+   "tags": [
+    "스마트시티",
+    "IT·SW·AI"
+   ],
+   "new_topic": null,
+   "entities": [
+    "three-phase traffic theory"
+   ],
+   "event": "linear-stability-homogeneous-traffic-three-phase",
+   "score": 3,
+   "ko": "3상 교통 이론 틀에서 동질 차량 교통의 선형 안정성",
+   "story_country": "글로벌",
+   "story_region": "글로벌",
+   "novel_entities": [],
+   "novel": false,
+   "rank": 3.0,
+   "also": [],
+   "countries": [
+    "글로벌"
+   ],
+   "basis": "abstract",
+   "title_ko": "Kerner·Klenov, 3상 교통이론 기반 동질 차량 흐름의 선형 안정성 해석 발표",
+   "brief": "Boris S. Kerner와 Sergey L. Klenov는 arXiv에 발표한 논문에서, 차량추종의 2차원 무차별(indifferent) 영역 안의 정상 흐름 상태가 유량·밀도·차량 속도와 차량 간격의 무작위 이질성과 관계없이 선형 안정이라고 해석적으로 증명했다고 밝혔다. 이들은 이 결과가 3상 교통이론의 핵심 안정성 가정을 뒷받침하며, 미시 3상 시뮬레이션에서 관측된 상전이의 핵심 발생(nucleation) 성격을 설명한다고 설명했다. 또한 영 고유값(λ0=0) 모드를 찾아내 플래툰 전체의 정상 속도가 균일하게 이동하는 현상과 연결했다.",
+   "why": "차량 간격이 불균일한 플래툰에서도 자유·동기화 흐름이 유지되는 조건이 있다는 점은 ADAS 적응형 순항 제어의 간격 설정 로직과 속도 목표값 설계에 참고할 수 있다."
+  },
+  {
+   "id": "52a829c3abba",
+   "url": "https://doi.org/10.47772/ijriss.2026.101200393",
+   "title": "Design, Control Architecture, Security Assessment, and Experimental Characterisation of an Arduino-Based Anti-Theft Retrofit Prototype for Legacy Vehicles",
+   "snippet": "Legacy vehicles lacking factory electronic immobilisers remain disproportionately vulnerable to theft, yet commercial telematics and engine-cutoff systems can be cost-prohibitive for older vehicle owners. This study presents the complete hardware–firmware architecture, security assessment, and evidence-bounded experimental characterisation of a low-cost Arduino Uno R3 retrofit prototype (indicative bill of materials ≈ MYR 155 / USD 35) integrating a GY-NEO6MV2 Global Positioning System (GPS) receiver, a SIM900A Global System for Mobile Communications (GSM) module, a 16×2 I2C liquid-crystal display (LCD), an audible piezo buzzer, and a 5-V active-low relay intended for distributor-ignition interruption. Static inspection of the complete 170-line C++ firmware revealed a cumulative escalation state machine triggered above a GPS ground-speed threshold of 0.4 km/h, dispatching four sequential",
+   "publisher": "International Journal of Research and Innovation in Social Science",
+   "region": "글로벌",
+   "country": "글로벌",
+   "published": "2026-12-24",
+   "kind": "paper",
+   "authors": "Shamsul Faisal Mohd Hussein, Muhammad Zaidan Abdul Manaf, Mohd Zakaria Mohammad Nasir, Shaiful Bakri bin Ismail, Muhammad Iqbal Zakaria",
+   "area": "research",
+   "tags": [
+    "IT·SW·AI",
+    "정책·규제"
+   ],
+   "new_topic": null,
+   "entities": [
+    "Arduino"
+   ],
+   "event": "arduino-antitheft-retrofit-legacy-vehicles",
+   "score": 3,
+   "ko": "레거시 차량용 Arduino 기반 도난방지 개조 프로토타입의 설계, 제어 구조, 보안 평가 및 실험적 특성 분석",
+   "story_country": "글로벌",
+   "story_region": "글로벌",
+   "novel_entities": [],
+   "novel": false,
+   "rank": 3.0,
+   "also": [],
+   "countries": [
+    "글로벌"
+   ],
+   "basis": "abstract",
+   "title_ko": "말레이시아 연구진, 노후 차량용 Arduino 기반 도난방지 개조 프로토타입 공개",
+   "brief": "Shamsul Faisal Mohd Hussein 등 말레이시아 연구진은 International Journal of Research and Innovation in Social Science에 발표한 논문에서, 전자식 이모빌라이저가 없는 노후 차량용 저가 도난방지 개조 장치를 소개했다. 장치는 Arduino Uno R3에 GPS 수신기, SIM900A GSM 모듈, 16×2 I2C LCD, 부저, 점화 배전기 차단용 릴레이를 결합했으며, 부품 비용은 약 MYR 155(USD 35)라고 밝혔다. 연구진은 펌웨어에서 GPS 지상속도 0.4km/h 이상을 기준으로 한 단계적 경보 상태 기계를 확인했다고 보고했다.",
+   "why": "저가 개조 장치의 경보 임계값과 단계별 대응 설계는 사용자 경고 UI와 원격 차단 기능의 기획 기준으로 참고할 수 있다."
+  },
+  {
+   "id": "769ab081ff16",
+   "url": "https://electrek.co/2026/12/25/wheel-e-podcast-biggest-electric-bike-related-stories-of-2026/",
+   "title": "Wheel-E Podcast: Biggest electric bike-related stories of 2026",
+   "snippet": "Here on Electrek ’s Wheel-E podcast, we discuss the most popular news stories from the world of electric bikes and other nontraditional electric vehicles. This time, that includes a wrap-up of the most popular stories of the year, such as new e-bike laws, Juiced’s Nomadix e-moto launch, a five-year update on Micah’s Chinese electric mini-truck, Honda’s electric mopeds, and more. more…",
+   "publisher": "Electrek",
+   "region": "북미",
+   "country": "미국",
+   "published": "2026-12-25T13:58:51+00:00",
+   "kind": "rss",
+   "area": "mobility",
+   "tags": [
+    "이륜차",
+    "마이크로모빌리티"
+   ],
+   "new_topic": null,
+   "entities": [
+    "Electrek"
+   ],
+   "event": "electrek-wheel-e-2026-ebike-recap",
+   "score": 2,
+   "ko": "Electrek 웨일-E 팟캐스트: 2026년 가장 큰 전기자전거 관련 뉴스",
+   "story_country": "미국",
+   "story_region": "북미",
+   "novel_entities": [],
+   "novel": false,
+   "rank": 2.0,
+   "also": [],
+   "countries": [
+    "미국"
+   ],
+   "resolved_url": "https://electrek.co/2026/12/25/wheel-e-podcast-biggest-electric-bike-related-stories-of-2026/",
+   "basis": "body",
+   "title_ko": "Electrek, 2026년 전기자전거 주요 뉴스 회고 팟캐스트 방영",
+   "brief": "미국 전기차 매체 Electrek은 Wheel-E 팟캐스트 에피소드에서 2026년 전기자전거 관련 인기 기사를 되짚었다고 보도했다. 다뤄진 주제는 새 전기자전거 법규, Juiced의 Nomadix 전기 오토바이 출시, 중국 전기 미니트럭 후속 점검, Honda의 전기 모페드 등이라고 밝혔다. 팟캐스트는 격주로 YouTube, Facebook, LinkedIn, Twitter에서 공개된다고 안내했다.",
+   "why": ""
+  },
+  {
+   "id": "69aa6f13fd8b",
+   "url": "https://cnevpost.com/2026/12/25/byd-fang-cheng-bao-surpasses-700000-cumulative-sales/?ref=rss",
+   "title": "BYD Fang Cheng Bao surpasses 700,000 cumulative sales as 2026 volume more than doubles",
+   "snippet": "Fang Cheng Bao sold 379,566 vehicles in the first 11 months of this year, up 106.55% year-on-year. Read the full article on CnEVPost .",
+   "publisher": "CnEVPost",
+   "region": "동아시아",
+   "country": "중국",
+   "published": "2026-12-25T01:22:13+00:00",
+   "kind": "rss",
+   "area": "car",
+   "tags": [
+    "신차·현지출시"
+   ],
+   "new_topic": null,
+   "entities": [
+    "BYD",
+    "Fang Cheng Bao"
+   ],
+   "event": "byd-fangchengbao-700k-sales",
+   "score": 2,
+   "ko": "BYD 팡청바오, 누적 판매 70만 대 돌파… 2026년 판매 두 배 이상 증가",
+   "story_country": "중국",
+   "story_region": "동아시아",
+   "novel_entities": [],
+   "novel": false,
+   "rank": 2.0,
+   "also": [],
+   "countries": [
+    "중국"
+   ],
+   "resolved_url": "https://cnevpost.com/2026/12/25/byd-fang-cheng-bao-surpasses-700000-cumulative-sales/?ref=rss",
+   "basis": "body",
+   "title_ko": "BYD 방청(Fang Cheng Bao), 누적 판매 70만 대 돌파",
+   "brief": "CnEVPost는 BYD의 개인화 브랜드 방청(Fang Cheng Bao)이 웨이보 공지를 통해 누적 판매 70만 대를 넘었다고 보도했다. 이 브랜드는 올해 1~11월 379,566대를 팔아 전년 대비 106.55% 증가했으며, 2025년 연간 판매 234,637대를 이미 넘어섰다. 11월 판매는 50,258대로 올해 월간 최고치였다. 회사는 12월 판매량과 모델별 내역은 공개하지 않았고, CnEVPost 집계 기준 12월 판매는 최소 23,697대로 추정된다고 전했다.",
+   "why": "판매 증가의 주력이 Tai 7 SUV라는 점은 중국 시장에서 SUV 라인업의 배터리 전기형과 장거리형 확장 전략을 검토하는 근거가 된다."
+  },
+  {
+   "id": "8e0f278488cf",
+   "url": "https://www.caranddriver.com/news/a74773606/car-and-driver-10-most-popular-stories-2026/",
+   "title": "These Are Car and Driver's 10 Most Popular Stories of 2026",
+   "snippet": "This year's top reads included the arrival of new EVs—from an affordable truck to a Ferrari—and comparison tests between popular three-row SUVs.",
+   "publisher": "Car and Driver",
+   "region": "북미",
+   "country": "미국",
+   "published": "2026-12-25T14:00:00+00:00",
+   "kind": "rss",
+   "area": "car",
+   "tags": [
+    "신차·현지출시"
+   ],
+   "new_topic": null,
+   "entities": [
+    "Car and Driver",
+    "Ferrari"
+   ],
+   "event": "car-and-driver-top10-stories-2026",
+   "score": 1,
+   "ko": "Car and Driver 2026년 인기 기사 10선",
+   "story_country": "미국",
+   "story_region": "북미",
+   "novel_entities": [],
+   "novel": false,
+   "rank": 1.0,
+   "also": [],
+   "countries": [
+    "미국"
+   ],
+   "resolved_url": "https://www.caranddriver.com/news/a74773606/car-and-driver-10-most-popular-stories-2026/",
+   "basis": "body",
+   "title_ko": "Car and Driver, 2026년 최다 조회 기사 10선 발표",
+   "brief": "미국 자동차 매체 Car and Driver는 2026년 한 해 독자들이 가장 많이 클릭한 기사 10선을 발표했다고 밝혔다. 매체는 Rivian R2 시승, 고유가 이후 인기가 커진 하이브리드, BMW Neue Klasse 전기차 출시, Nissan의 새 Skyline 세단 공개 등을 올해 주요 이슈로 꼽았다. 이와 함께 Camaro 복귀, Dodge Copperhead, Toyota Tundra TRD Hammer, Ram Ramcharger 등 향후 5년 내 출시 예정 차량 기사도 인기를 얻었다고 전했다.",
+   "why": "고유가 국면에서 하이브리드 관심이 높아졌다는 점은 미국 시장의 파워트레인 구성 기획에 참고할 수 있다."
+  }
+ ],
+ "sources": [
+  {
+   "source": "Google News 미국: car design",
+   "region": "북미",
+   "country": "미국",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=car%20design%20when%3A1d&hl=en-US&gl"
+  },
+  {
+   "source": "Google News 미국: new car launch",
+   "region": "북미",
+   "country": "미국",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=new%20car%20launch%20when%3A1d&hl=en"
+  },
+  {
+   "source": "Google News 미국: electric vehicle",
+   "region": "북미",
+   "country": "미국",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=electric%20vehicle%20when%3A1d&hl=en"
+  },
+  {
+   "source": "Google News 미국: micromobility",
+   "region": "북미",
+   "country": "미국",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=micromobility%20when%3A1d&hl=en-US&g"
+  },
+  {
+   "source": "Google News 미국: robotaxi",
+   "region": "북미",
+   "country": "미국",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=robotaxi%20when%3A1d&hl=en-US&gl=US&"
+  },
+  {
+   "source": "Google News 캐나다: new car Canada",
+   "region": "북미",
+   "country": "캐나다",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=new%20car%20Canada%20when%3A1d&hl=en"
+  },
+  {
+   "source": "Google News 캐나다: electric vehicle Canada",
+   "region": "북미",
+   "country": "캐나다",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=electric%20vehicle%20Canada%20when%3"
+  },
+  {
+   "source": "Google News 멕시코: auto nuevo México",
+   "region": "북미",
+   "country": "멕시코",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=auto%20nuevo%20M%C3%A9xico%20when%3A"
+  },
+  {
+   "source": "Google News 멕시코: auto eléctrico",
+   "region": "북미",
+   "country": "멕시코",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=auto%20el%C3%A9ctrico%20when%3A1d&hl"
+  },
+  {
+   "source": "Google News 멕시코: movilidad urbana",
+   "region": "북미",
+   "country": "멕시코",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=movilidad%20urbana%20when%3A1d&hl=es"
+  },
+  {
+   "source": "Google News 독일: Autodesign",
+   "region": "유럽",
+   "country": "독일",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Autodesign%20when%3A1d&hl=de&gl=DE&c"
+  },
+  {
+   "source": "Google News 독일: Elektroauto neu",
+   "region": "유럽",
+   "country": "독일",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Elektroauto%20neu%20when%3A1d&hl=de&"
+  },
+  {
+   "source": "Google News 독일: Mobilität Zukunft",
+   "region": "유럽",
+   "country": "독일",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Mobilit%C3%A4t%20Zukunft%20when%3A1d"
+  },
+  {
+   "source": "Google News 독일: autonomes Fahren",
+   "region": "유럽",
+   "country": "독일",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=autonomes%20Fahren%20when%3A1d&hl=de"
+  },
+  {
+   "source": "Google News 프랑스: design automobile",
+   "region": "유럽",
+   "country": "프랑스",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=design%20automobile%20when%3A1d&hl=f"
+  },
+  {
+   "source": "Google News 프랑스: voiture électrique nouvelle",
+   "region": "유럽",
+   "country": "프랑스",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=voiture%20%C3%A9lectrique%20nouvelle"
+  },
+  {
+   "source": "Google News 프랑스: mobilité urbaine",
+   "region": "유럽",
+   "country": "프랑스",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=mobilit%C3%A9%20urbaine%20when%3A1d&"
+  },
+  {
+   "source": "Google News 영국: car design",
+   "region": "유럽",
+   "country": "영국",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=car%20design%20when%3A1d&hl=en-GB&gl"
+  },
+  {
+   "source": "Google News 영국: new car UK",
+   "region": "유럽",
+   "country": "영국",
+   "ok": false,
+   "n": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=new%20car%20UK%20when%3A1d&hl=en-GB&gl"
+  },
+  {
+   "source": "Google News 영국: e-bike cargo",
+   "region": "유럽",
+   "country": "영국",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=e-bike%20cargo%20when%3A1d&hl=en-GB&"
+  },
+  {
+   "source": "Google News 이탈리아: design auto",
+   "region": "유럽",
+   "country": "이탈리아",
+   "ok": false,
+   "n": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=design%20auto%20when%3A1d&hl=it&gl=IT&"
+  },
+  {
+   "source": "Google News 이탈리아: auto elettrica nuova",
+   "region": "유럽",
+   "country": "이탈리아",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=auto%20elettrica%20nuova%20when%3A1d"
+  },
+  {
+   "source": "Google News 이탈리아: mobilità sostenibile",
+   "region": "유럽",
+   "country": "이탈리아",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=mobilit%C3%A0%20sostenibile%20when%3"
+  },
+  {
+   "source": "Google News 중국: 新能源汽车 新车",
+   "region": "동아시아",
+   "country": "중국",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E6%96%B0%E8%83%BD%E6%BA%90%E6%B1%BD"
+  },
+  {
+   "source": "Google News 중국: 汽车设计",
+   "region": "동아시아",
+   "country": "중국",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E6%B1%BD%E8%BD%A6%E8%AE%BE%E8%AE%A1"
+  },
+  {
+   "source": "Google News 중국: 智能驾驶",
+   "region": "동아시아",
+   "country": "중국",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E6%99%BA%E8%83%BD%E9%A9%BE%E9%A9%B6"
+  },
+  {
+   "source": "Google News 중국: 智能座舱",
+   "region": "동아시아",
+   "country": "중국",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E6%99%BA%E8%83%BD%E5%BA%A7%E8%88%B1"
+  },
+  {
+   "source": "Google News 한국: 신차 출시",
+   "region": "동아시아",
+   "country": "한국",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%8B%A0%EC%B0%A8%20%EC%B6%9C%EC%8B"
+  },
+  {
+   "source": "Google News 한국: 전기차",
+   "region": "동아시아",
+   "country": "한국",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%A0%84%EA%B8%B0%EC%B0%A8%20when%3"
+  },
+  {
+   "source": "Google News 한국: 자동차 디자인",
+   "region": "동아시아",
+   "country": "한국",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%9E%90%EB%8F%99%EC%B0%A8%20%EB%94"
+  },
+  {
+   "source": "Google News 한국: 모빌리티",
+   "region": "동아시아",
+   "country": "한국",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EB%AA%A8%EB%B9%8C%EB%A6%AC%ED%8B%B0"
+  },
+  {
+   "source": "Google News 한국: 자율주행",
+   "region": "동아시아",
+   "country": "한국",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%9E%90%EC%9C%A8%EC%A3%BC%ED%96%89"
+  },
+  {
+   "source": "Google News 일본: 新型車 発表",
+   "region": "동아시아",
+   "country": "일본",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E6%96%B0%E5%9E%8B%E8%BB%8A%20%E7%99"
+  },
+  {
+   "source": "Google News 일본: 電気自動車",
+   "region": "동아시아",
+   "country": "일본",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E9%9B%BB%E6%B0%97%E8%87%AA%E5%8B%95"
+  },
+  {
+   "source": "Google News 일본: カーデザイン",
+   "region": "동아시아",
+   "country": "일본",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E3%82%AB%E3%83%BC%E3%83%87%E3%82%B6"
+  },
+  {
+   "source": "Google News 일본: モビリティ",
+   "region": "동아시아",
+   "country": "일본",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E3%83%A2%E3%83%93%E3%83%AA%E3%83%86"
+  },
+  {
+   "source": "Google News 인도: car launch India",
+   "region": "남아시아",
+   "country": "인도",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=car%20launch%20India%20when%3A1d&hl="
+  },
+  {
+   "source": "Google News 인도: electric scooter India",
+   "region": "남아시아",
+   "country": "인도",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=electric%20scooter%20India%20when%3A"
+  },
+  {
+   "source": "Google News 인도: EV India",
+   "region": "남아시아",
+   "country": "인도",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=EV%20India%20when%3A1d&hl=en-IN&gl=I"
+  },
+  {
+   "source": "Google News 인도(힌디): इलेक्ट्रिक कार",
+   "region": "남아시아",
+   "country": "인도(힌디)",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E0%A4%87%E0%A4%B2%E0%A5%87%E0%A4%95"
+  },
+  {
+   "source": "Google News 인도(힌디): नई कार लॉन्च",
+   "region": "남아시아",
+   "country": "인도(힌디)",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E0%A4%A8%E0%A4%88%20%E0%A4%95%E0%A4"
+  },
+  {
+   "source": "Google News 파키스탄: car launch Pakistan",
+   "region": "남아시아",
+   "country": "파키스탄",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=car%20launch%20Pakistan%20when%3A1d&"
+  },
+  {
+   "source": "Google News 파키스탄: electric vehicle Pakistan",
+   "region": "남아시아",
+   "country": "파키스탄",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=electric%20vehicle%20Pakistan%20when"
+  },
+  {
+   "source": "Google News 인도네시아: mobil baru",
+   "region": "동남아시아",
+   "country": "인도네시아",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=mobil%20baru%20when%3A1d&hl=id&gl=ID"
+  },
+  {
+   "source": "Google News 인도네시아: mobil listrik",
+   "region": "동남아시아",
+   "country": "인도네시아",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=mobil%20listrik%20when%3A1d&hl=id&gl"
+  },
+  {
+   "source": "Google News 인도네시아: motor listrik",
+   "region": "동남아시아",
+   "country": "인도네시아",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=motor%20listrik%20when%3A1d&hl=id&gl"
+  },
+  {
+   "source": "Google News 인도네시아: desain mobil",
+   "region": "동남아시아",
+   "country": "인도네시아",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=desain%20mobil%20when%3A1d&hl=id&gl="
+  },
+  {
+   "source": "Google News 태국: รถยนต์ไฟฟ้า",
+   "region": "동남아시아",
+   "country": "태국",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E0%B8%A3%E0%B8%96%E0%B8%A2%E0%B8%99"
+  },
+  {
+   "source": "Google News 태국: รถใหม่ เปิดตัว",
+   "region": "동남아시아",
+   "country": "태국",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E0%B8%A3%E0%B8%96%E0%B9%83%E0%B8%AB"
+  },
+  {
+   "source": "Google News 베트남: xe điện",
+   "region": "동남아시아",
+   "country": "베트남",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=xe%20%C4%91i%E1%BB%87n%20when%3A1d&h"
+  },
+  {
+   "source": "Google News 베트남: ô tô mới ra mắt",
+   "region": "동남아시아",
+   "country": "베트남",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%C3%B4%20t%C3%B4%20m%E1%BB%9Bi%20ra%"
+  },
+  {
+   "source": "Google News 말레이시아: kereta elektrik",
+   "region": "동남아시아",
+   "country": "말레이시아",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=kereta%20elektrik%20when%3A1d&hl=en-"
+  },
+  {
+   "source": "Google News 말레이시아: new car Malaysia",
+   "region": "동남아시아",
+   "country": "말레이시아",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=new%20car%20Malaysia%20when%3A1d&hl="
+  },
+  {
+   "source": "Google News 필리핀: car launch Philippines",
+   "region": "동남아시아",
+   "country": "필리핀",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=car%20launch%20Philippines%20when%3A"
+  },
+  {
+   "source": "Google News 필리핀: electric jeepney",
+   "region": "동남아시아",
+   "country": "필리핀",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=electric%20jeepney%20when%3A1d&hl=en"
+  },
+  {
+   "source": "Google News 튀르키예: elektrikli otomobil",
+   "region": "서남아시아",
+   "country": "튀르키예",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=elektrikli%20otomobil%20when%3A1d&hl"
+  },
+  {
+   "source": "Google News 튀르키예: yeni otomobil",
+   "region": "서남아시아",
+   "country": "튀르키예",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=yeni%20otomobil%20when%3A1d&hl=tr&gl"
+  },
+  {
+   "source": "Google News UAE: سيارة كهربائية",
+   "region": "서남아시아",
+   "country": "UAE",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9%20%D9"
+  },
+  {
+   "source": "Google News UAE: سيارة جديدة",
+   "region": "서남아시아",
+   "country": "UAE",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9%20%D8"
+  },
+  {
+   "source": "Google News 사우디아라비아: سيارة كهربائية السعودية",
+   "region": "서남아시아",
+   "country": "사우디아라비아",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9%20%D9"
+  },
+  {
+   "source": "Google News 이집트: سيارة كهربائية مصر",
+   "region": "아프리카",
+   "country": "이집트",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9%20%D9"
+  },
+  {
+   "source": "Google News 모로코: voiture Maroc",
+   "region": "아프리카",
+   "country": "모로코",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=voiture%20Maroc%20when%3A1d&hl=fr&gl"
+  },
+  {
+   "source": "Google News 모로코: mobilité électrique Maroc",
+   "region": "아프리카",
+   "country": "모로코",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=mobilit%C3%A9%20%C3%A9lectrique%20Ma"
+  },
+  {
+   "source": "Google News 나이지리아: electric vehicle Nigeria",
+   "region": "아프리카",
+   "country": "나이지리아",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=electric%20vehicle%20Nigeria%20when%"
+  },
+  {
+   "source": "Google News 나이지리아: car Nigeria",
+   "region": "아프리카",
+   "country": "나이지리아",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=car%20Nigeria%20when%3A1d&hl=en-NG&g"
+  },
+  {
+   "source": "Google News 케냐: electric motorcycle Kenya",
+   "region": "아프리카",
+   "country": "케냐",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=electric%20motorcycle%20Kenya%20when"
+  },
+  {
+   "source": "Google News 케냐: boda boda electric",
+   "region": "아프리카",
+   "country": "케냐",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=boda%20boda%20electric%20when%3A1d&h"
+  },
+  {
+   "source": "Google News 남아공: new car South Africa",
+   "region": "아프리카",
+   "country": "남아공",
+   "ok": false,
+   "n": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=new%20car%20South%20Africa%20when%3A1d"
+  },
+  {
+   "source": "Google News 남아공: electric vehicle South Africa",
+   "region": "아프리카",
+   "country": "남아공",
+   "ok": false,
+   "n": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=electric%20vehicle%20South%20Africa%"
+  },
+  {
+   "source": "Electrek",
+   "region": "북미",
+   "country": "미국",
+   "ok": true,
+   "n": 4
+  },
+  {
+   "source": "InsideEVs",
+   "region": "북미",
+   "country": "미국",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "source": "Car and Driver",
+   "region": "북미",
+   "country": "미국",
+   "ok": true,
+   "n": 6
+  },
+  {
+   "source": "electrive",
+   "region": "유럽",
+   "country": "독일",
+   "ok": true,
+   "n": 1
+  },
+  {
+   "source": "CnEVPost",
+   "region": "동아시아",
+   "country": "중국",
+   "ok": true,
+   "n": 5
+  },
+  {
+   "source": "Yanko Design",
+   "region": "글로벌",
+   "country": "글로벌",
+   "ok": true,
+   "n": 11
+  },
+  {
+   "source": "designboom transportation",
+   "region": "글로벌",
+   "country": "글로벌",
+   "ok": true,
+   "n": 0
+  },
+  {
+   "source": "detikOto",
+   "region": "동남아시아",
+   "country": "인도네시아",
+   "ok": false,
+   "n": 0,
+   "error": "HTTPSConnectionPool(host='rss.detik.com', port=443): Max retries exceeded with url: /index.php/oto (Caused by NameResolu"
+  },
+  {
+   "source": "arXiv",
+   "region": "글로벌",
+   "country": "글로벌",
+   "ok": true,
+   "n": 42
+  },
+  {
+   "source": "OpenAlex",
+   "region": "글로벌",
+   "country": "글로벌",
+   "ok": true,
+   "n": 130
+  }
+ ],
+ "not_shown": [],
+ "held": 0,
+ "usage": {
+  "total_usd": 0.0667,
+  "budget_usd": 0.5,
+  "stages": {
+   "triage": {
+    "calls": 3,
+    "input": 13289,
+    "output": 8477,
+    "usd": 0.005567
+   },
+   "brief": {
+    "calls": 7,
+    "input": 32279,
+    "output": 17637,
+    "usd": 0.012046000000000001
+   },
+   "overview": {
+    "calls": 1,
+    "input": 12250,
+    "output": 2461,
+    "usd": 0.04911
+   }
+  }
+ }
+}
